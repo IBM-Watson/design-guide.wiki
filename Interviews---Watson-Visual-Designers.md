@@ -4,21 +4,21 @@ Chef Watson, Developer Cloud, Machine Translation, QA Tool, Watson Knowledge Stu
 
 ## FONTS
 ### Which fonts do you use?
-**D1** - Helvetica Neue for IBM - One front end she works with has this font stack, but the other one doesn't. 
+**D1** - Helvetica Neue for IBM - One front end she works with has this font stack, but the other one doesn't.  
 **D2** - Everything she does is for the web, font stack, Helvetica Neue for IBM, Helvetica, Arial, they have to be in line with marketing and that’s what they use.  Found the font stack through inspecting the marketing site.  Everything is in flux, they decided to not use Open Sans because it felt out of character with the other other fonts.  
 **D3** - Helvetica Neue for IBM, if something that is not getting shown to anybody Arial Tahoma  
 **D4** - 
 **D5** - 
 
 ###How do you decide which font to use?
-**D1** - She started working in an internship, that's what she used then and she's carried it through.
+**D1** - She started working in an internship, that's what she used then and she's carried it through.  
 **D2** - Currently going through a redesign, the biggest concern is accessibility  
 **D3** - If it’s anything official, the default H for IBM, then all the variation  
 **D4** - 
 **D5** - 
 
 ###What are your fall back fonts when you can't use your first choice?
-**D1** - Doesn't use anything outside of Helvetica. She leaves the fallback fonts to the front end devs.
+**D1** - Doesn't use anything outside of Helvetica. She leaves the fallback fonts to the front end devs.  
 **D2** - Arial  
 **D3** - Whatever is in the library, font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
 **D4** - 
