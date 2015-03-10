@@ -1,15 +1,15 @@
-Conducted on 3/9/15
-Products Currently Working On -
+Conducted on 3/9/15  
+Products Currently Working On -  
 Chef Watson, Developer Cloud, Machine Translation, QA Tool, Watson Knowledge Studio, Watson Explore
 
 ## FONTS
-**Which fonts do you use?**
+**Which fonts do you use?**  
 **D1** - Helvetica Neue for IBM - One front end she works with has this font stack, but the other one doesn't. 
 
-**How do you decide which font to use?**
+**How do you decide which font to use?**  
 **D1** - She started working in an internship, that's what she used then and she's carried it through.
 
-**What are your fall back fonts when you can't use your first choice?**
+**What are your fall back fonts when you can't use your first choice?**  
 **D1** - Doesn't use anything outside of Helvetica. She leaves the fallback fonts to the front end devs.
 
 **How do you make decisions on letter-spacing, line-height, size ratios?**
