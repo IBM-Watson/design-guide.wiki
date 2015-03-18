@@ -23,4 +23,10 @@ The IBM Watson color system consists of a set of primary colors and secondary co
 
 **Visual example:**  
 1. color hierarchy chart  
-2. warm palette vs cool palette or light palette vs dark palettealette
+2. warm palette vs cool palette or light palette vs dark palette
+
+## Iconography
+The IBM Design Language offers three types of iconography to address a variety of scenarios in which a visual representation is valuable to the user. Each icon will have assigned concepts it represents.
+
+**Visual Example**
+1. List of IBM Design Icons
