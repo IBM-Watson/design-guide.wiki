@@ -17,7 +17,7 @@ Designers remember them.
 ### Short Headings
 1. Introduce Cognitive  
 2. Inform Interactions  
-3a. Support Flexibility
+3a. Support Flexibility  
 3b. Personalize Experiences
 
 ---
