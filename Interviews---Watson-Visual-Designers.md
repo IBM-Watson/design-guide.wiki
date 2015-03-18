@@ -2,6 +2,44 @@ Conducted on 3/9/15
 Products Currently Working On -  
 Chef Watson, Developer Cloud, Machine Translation, QA Tool, Watson Knowledge Studio, Watson Explore
 
+--------------------------------------------------------------
+## Interview Synthesis  
+### FONTS
+* NO to Open Sans - the personality didn't feel right
+* We need to be more conscious on how the fonts show on Windows machines
+* Letter Spacing / Line height is all eyeballed or pulled in default from a framework
+* Font stack the is mostly used -- "Helvetica Neue for IBM", Helvetica, Arial, sans-serif;
+* Not a single designer mentioned Roboto for mobile font
+
+### COLOR
+* Current Watson palette is not accessible - designers have been using color as accents
+* Color hierarchy was determined by the lack of accessibility
+* If one color was used the most, it was the blue
+
+### MOBILE
+* When it comes to mobile, one designer just let's their FED "just handle it"
+* Only 1 designer is doing mobile first -- mostly because the products for which I interviewed for are not consumed on mobile devices
+* Also, lack of knowledge when it came to developing production level code effected whether or not they designed Mobile First
+
+### GRID
+* One visual designer just let's her FED "just deal with it" when it comes to picking a grid / aka responsive design
+* All visual designers interviewed use a grid system, except for one
+* Grids that are picked are chosen either by what they are comfortable using or what looks good
+
+### PRODUCT
+* Most everybody has the "IBM Watson Product Name" as their header"
+* "Logo" is used on the login screen
+* Avatar is used as a loading graphic
+* Color scheme is used by one designer to dictate it's a Watson product
+* Couple of the designers don't have use for any branding -- demo applications using the APIs
+
+## TOOLS/PROCESS
+* Illustrator, Sketch, and some coding
+* ALL designers interviewed have wonderful working relationships with their FEDs
+* One designer gets into the GitHub repo after the FED does their initial pass to go through the detailing process and makes sure everything is up to her standard
+--------------------------------------------------------------
+
+
 ## FONTS
 ### Which fonts do you use?
 **D1** - Helvetica Neue for IBM - One front end she works with has this font stack, but the other one doesn't.  
