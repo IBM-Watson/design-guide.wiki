@@ -32,7 +32,7 @@ The IBM Watson color system consists of a set of primary colors and secondary co
 ## Iconography
 The IBM Design Language offers three types of iconography to address a variety of scenarios in which a visual representation is valuable to the user. Each icon will have assigned concepts it represents.
 
-**Visual Example**
+**Visual Example**  
 1. Preview of IBM Design Icons
  
 **Resouces:** .ZIP folder
