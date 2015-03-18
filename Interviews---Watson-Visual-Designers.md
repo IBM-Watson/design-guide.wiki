@@ -33,10 +33,11 @@ Chef Watson, Developer Cloud, Machine Translation, QA Tool, Watson Knowledge Stu
 * Color scheme is used by one designer to dictate it's a Watson product
 * Couple of the designers don't have use for any branding -- demo applications using the APIs
 
-## TOOLS/PROCESS
+### TOOLS/PROCESS
 * Illustrator, Sketch, and some coding
 * ALL designers interviewed have wonderful working relationships with their FEDs
 * One designer gets into the GitHub repo after the FED does their initial pass to go through the detailing process and makes sure everything is up to her standard
+
 --------------------------------------------------------------
 
 
