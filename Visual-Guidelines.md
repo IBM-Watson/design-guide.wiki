@@ -29,7 +29,7 @@ The IBM Watson color system consists of a set of primary colors and secondary co
 1. color hierarchy chart  
 
 ![Color Hierarchy Chart](https://cloud.githubusercontent.com/assets/9538528/6619682/e72e93d6-c899-11e4-92bf-68a51e87ef21.png)
-Choose a primary color, a secondary color, and a accent color (or set of colors).
+Choose a primary color, a secondary color, and a accent color and balance with ample white space for emphasis.
 
 2. warm palette vs cool palette or light palette vs dark palette
 
