@@ -20,4 +20,10 @@
 3. Personalize Experiences
 
 ---
+#### Principle 1 (as-is)
+**Give the user a set of cognitive training wheels.**
+_Introduce cognitive computing to first-time users and continue to provide unobtrusive support as needed._
 
+- Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
+- Educate the user throughout the experience without interrupting his or her workflow. Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
+- Reinforce cognitive behaviors with intelligent defaults and positive feedback in order to gradually adjust the user’s habits.
