@@ -1,7 +1,7 @@
-### Goals for the Design Principles
-##### They are explicitly related to Watson.
-##### Designers use them.
-##### Designers remember them.
+#### Goals for the Design Principles
+They are explicitly related to Watson.  
+Designers use them.  
+Designers remember them.  
 
 ---
 ### Mildly Cheesy (But Memorable!) Transportation-Themed Taglines
