@@ -8,4 +8,6 @@ As a rule and wherever possible, the typeface of choice should be Helvetica Neue
 Visual Examples: List of acceptable weights: roman, medium, bold, light, italic.
 
 ### Cross-Platform Fontstack Options
-List Desktop or Browser, iOS, Android options
+Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
+iOS: font-family: "Helvetica Neue";  
+Android options: font-family: "Roboto";
