@@ -23,10 +23,11 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 **Resouces:** .ASE File 
 
 ### Choosing Your Color Palette
-The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product.The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Create balance in your designs by using ample white space and neutrals. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without  additional colors. Use color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, cool colors can feel soothing. 
+The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product. The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Create balance in your designs by using ample white space and neutrals. Use tints and shades of your primary or secondary colors to unify your design. When combining colors, adhere to the IBM Design Language recommendations for accessibility. These values can add variety to your palette without  additional colors. Use color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, cool colors can feel soothing. 
 
 **Visual example:**  
 1. color hierarchy chart  
+![Color Hierarchy Chart](https://cloud.githubusercontent.com/assets/9538528/6619682/e72e93d6-c899-11e4-92bf-68a51e87ef21.png)
 2. warm palette vs cool palette or light palette vs dark palette
 
 ## Iconography
