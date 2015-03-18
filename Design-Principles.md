@@ -4,7 +4,7 @@
 ##### Designers remember them.
 
 ---
-### Mildly Cheesy (But Memorable!) Taglines
+### Mildly Cheesy (But Memorable!) Transportation-Themed Taglines
 1. Give the user a set of cognitive training wheels.  
 2. Sophisticated technology, ready for a novice driver.  
 3. Let the user choose to take the highways or byways.
