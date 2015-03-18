@@ -5,9 +5,22 @@ stack is straightforward and on-brand. Text is largely differentiated by nothing
 ### Helvetica Neue for IBM
 As a rule and wherever possible, the typeface of choice should be Helvetica Neue. It is the font of science and the information age, with a precision and a purposeful neutrality that commands respect. When objectivity is the goal, we lean on Helvetica Neue to do the hard work of conveying information. Its clean confidence makes it ideal for our product design.  
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
+
 Visual Examples: List of acceptable weights: roman, medium, bold, light, italic.
 
 ### Cross-Platform Fontstack Options
 Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
 iOS: font-family: "Helvetica Neue";  
 Android options: font-family: "Roboto";
+
+## Color
+Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while nodding to the broader IBM agenda.
+
+Visual example: list of Watson colors and values
+
+### Choosing Your Color Palette
+The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product.The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Create balance in your designs by using ample white space and neutrals. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without  additional colors.  
+
+Visual example:  
+1. color hierarchy chart  
+2. warm palette vs cool palette or light palette vs dark palettealette
