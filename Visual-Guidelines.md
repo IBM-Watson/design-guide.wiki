@@ -18,7 +18,8 @@ Android options: font-family: "Roboto";
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while nodding to the broader IBM agenda.
 
 **Visual example:**  
-1.list of Watson colors, HEX codes  
+1.list of Watson colors, HEX codes
+
 **Resouces:** .ASE File 
 
 ### Choosing Your Color Palette
@@ -32,5 +33,6 @@ The IBM Watson color system consists of a set of primary colors and secondary co
 The IBM Design Language offers three types of iconography to address a variety of scenarios in which a visual representation is valuable to the user. Each icon will have assigned concepts it represents.
 
 **Visual Example**
-1. Preview of IBM Design Icons, 
+1. Preview of IBM Design Icons
+ 
 **Resouces:** .ZIP folder
