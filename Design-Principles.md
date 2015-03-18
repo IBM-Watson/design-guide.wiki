@@ -10,7 +10,7 @@
 3. Let the user choose to take the highways or byways.
 
 ### Less Memorable (But Descriptive) Taglines
-1. Make it simple to start without getting in the way of the user.
+1. Make it simple for users to start, without getting in their way.
 2. Explain what Watson is doing when it helps the user.
 3. Offer up control when the user wants it.
 
