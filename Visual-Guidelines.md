@@ -18,17 +18,21 @@ Android options: font-family: "Roboto";
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while nodding to the broader IBM agenda.
 
 **Visual example:**  
-1.list of Watson colors, HEX codes
+1. list of Watson colors, HEX codes
 
-**Resouces:** .ASE File 
+**Resources:** .ASE File 
 
 ### Choosing Your Color Palette
-The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product. The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Create balance in your designs by using ample white space and neutrals. Use tints and shades of your primary or secondary colors to unify your design. When choosing colors for desktop experiences, adhere to the IBM Design Language recommendations for accessibility. These values can add variety to your palette without  additional colors. Use color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, cool colors can feel soothing. 
+The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product. The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Create balance in your designs by using ample white space and neutrals. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without  additional colors. Use color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, cool colors can feel soothing. When choosing colors for desktop experiences, it is important to adhere to the IBM Design Language recommendations for accessibility. 
 
 **Visual example:**  
 1. color hierarchy chart  
+
 ![Color Hierarchy Chart](https://cloud.githubusercontent.com/assets/9538528/6619682/e72e93d6-c899-11e4-92bf-68a51e87ef21.png)
+
 2. warm palette vs cool palette or light palette vs dark palette
+
+**Resources:** Link to IBM Design accessibility recommendations for color values
 
 ## Iconography
 The IBM Design Language offers three types of iconography to address a variety of scenarios in which a visual representation is valuable to the user. Each icon will have assigned concepts it represents.
@@ -36,4 +40,4 @@ The IBM Design Language offers three types of iconography to address a variety o
 **Visual Example**  
 1. Preview of IBM Design Icons
  
-**Resouces:** .ZIP folder
+**Resources:** .ZIP folder
