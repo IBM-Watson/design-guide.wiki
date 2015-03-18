@@ -7,15 +7,18 @@ Another insight is that the term "Pattern" has a very different meaning to each 
 There were three distinct organizational styles that came out of the card sorting. They have very similar looking IA, but very distinct reasoning behind the organization.
 
 **Scale and Scope of the information**
+
 This system goes from big, overarching ideas to small, very specific code snippets.
 ![](https://cloud.githubusercontent.com/assets/5400092/6719508/1191b5f6-cd89-11e4-98fe-27ca9b6b8834.png)
 ![](https://cloud.githubusercontent.com/assets/5400092/6719512/14da8e9a-cd89-11e4-986d-d91a924dcbbe.png)
 
 **Disciplines**
+
 The second was arranged into General Principles, and then into the individual disciplines (Visual, UX, and Front-End Dev).
 ![](https://cloud.githubusercontent.com/assets/5400092/6719522/202e8ecc-cd89-11e4-9e73-ee3017d551b7.png)
 
 **Design, Code, and Both**
+
 The third broke all the parts into a General Principles, Design, and Code silos.
 ![](https://cloud.githubusercontent.com/assets/5400092/6719526/29e8a01a-cd89-11e4-9990-86ebf29816f5.png)
 ![](https://cloud.githubusercontent.com/assets/5400092/6719529/2d8fee44-cd89-11e4-8a4f-3cfab1459760.png)
