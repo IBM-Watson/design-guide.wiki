@@ -17,7 +17,8 @@ Designers remember them.
 ### Short Headings
 1. Introduce Cognitive  
 2. Inform Interactions  
-3. Allow for User Control
+3a. Support Flexibility
+3b. Personalize Experiences
 
 ---
 #### Principle 1 (as-is)  
