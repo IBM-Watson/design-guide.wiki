@@ -14,6 +14,11 @@ As a rule and wherever possible, the typeface of choice should be Helvetica Neue
 **Visual Examples:**  
 1. List of acceptable weights: roman, medium, bold, light, italic.
 
+### Typographic Scale
+IBM Watson uses modular type scales to create harmonious proportions and structure. Whenever possible, use a visual type scale to establish balance and determine relationships between font sizes.
+
+**Resources:** IBM Design examples for typographic scale
+
 ### Cross-Platform Fontstack Options
 Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
 iOS: font-family: "Helvetica Neue";  
