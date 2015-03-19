@@ -10,7 +10,7 @@ Typography is the vehicle that delivers content to interfaces. It sets the visua
 1. Helvetica Neue for IBM font stack code
 
 ### Helvetica Neue for IBM
-As a rule and wherever possible, the typeface of choice should be Helvetica Neue. It is the font of science and the information age, with a precision and a purposeful neutrality that commands respect. Its clean confidence makes it ideal for our Watson product design.
+As a rule and wherever possible, the typeface of choice should be Helvetica Neue. It is the font of science and the information age, with a precision and a purposeful neutrality that commands respect. Its clean confidence makes it ideal for our Watson product design.  
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
 
 **Visual Examples:**
