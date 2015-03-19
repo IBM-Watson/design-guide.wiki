@@ -2,7 +2,13 @@ I spent two days conducting card sorting exercises with 11 different visual desi
 
 The first insight that came out of card sorting is that "Style Guide" has a very common understanding amongst all testers, and that it unanimously includes at least: Typography, Color Palettes, and Icons. It could also include Language and Animation, but that was not as common across the board.
 
-Another insight is that the term "Pattern" has a very different meaning to each person. To the visual designers, it was either visual patterns or code patterns made up of elements. Some UX designers used it for coded patterns or not at all. It was rarely used by everyone else because it was too general, and they preferred a more specific title such as "HTML Elements".
+Another insight is that the term "Pattern" has a very different meaning to each person. To the visual designers, it was either visual patterns or code patterns made up of elements. Some UX designers used it for coded patterns or not at all. It was rarely used by everyone else because it was too general, and they preferred a more specific title such as "HTML Elements". Here are some of the quotes about "Pattern":
+* “Patterns are everywhere, not just code.”
+* "Patterns encompasses a lot: animations and navigation, etc.”
+* “Pattern library may be used elsewhere normally, but it doesn't resonate well with me.”
+* “Pattern library covers the entire ground, not just the elements.”
+* “I liked the titles that were more descriptive, I don’t like patterns, elements, guidelines.” 
+* “HTML elements, elements, and patterns are a mix of the other ones (inside the UI group she made): elements are things, HTML is the specific code”
 
 There were three distinct organizational styles that came out of the card sorting. They have very similar looking IA, but very distinct reasoning behind the organization.
 
