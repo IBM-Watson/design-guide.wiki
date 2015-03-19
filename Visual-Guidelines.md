@@ -1,3 +1,8 @@
+**Goal for the Visual Guidelines:** Designers create uniquely Watson experiences.
+
+***
+
+
 ## Typography
 Typography is the atomic element of interface design. It sets the visual tone for the Design Language across all manifestations. As a modern, clear and obvious manifestation of our capabilities, our typographic 
 stack is straightforward and on-brand. Text is largely differentiated by nothing more than size and weight, keeping other properties the same or similar, differentiating only when necessary for the sake of clarity.
