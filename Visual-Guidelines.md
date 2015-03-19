@@ -25,9 +25,9 @@ IBM Watson uses modular type scales to create harmonious proportions and structu
 **Resources:** IBM Design examples for typographic scale
 
 ### Cross-Platform Fontstack Options
-Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;
-Apple Watch: font-family: “San Francisco”; (add this? @una)
-iOS: font-family: "Helvetica Neue";
+Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
+Apple Watch: font-family: “San Francisco”;  
+iOS: font-family: "Helvetica Neue";  
 Android options: font-family: "Roboto";
 
 ## Color
