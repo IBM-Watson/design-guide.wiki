@@ -13,3 +13,9 @@ Humane? ("The bar for natural interaction is human standards." – Brad Becker)
 Helpful?
 
 Epic?
+
+
+
+[IBM Watson landing page]:http://www.ibm.com/smarterplanet/us/en/ibmwatson/index.html
+[IBM Design Language]:http://www.ibm.com/design/language/
+* Think about the use of we/our
