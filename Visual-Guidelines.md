@@ -6,23 +6,24 @@
 ## Typography
 Typography is the vehicle that delivers content to interfaces. It sets the visual tone for the entire Watson experience. As a modern and clear display of our capabilities, our typographic stack is straightforward and on-brand. Text is largely differentiated by size and weight, keeping other properties the same or similar, differentiating only when necessary for the sake of clarity.
 
-**Visual Examples:**
+**Visual Example:**  
 1. Helvetica Neue for IBM font stack code
 
 ### Helvetica Neue for IBM
 As a rule and wherever possible, the typeface of choice should be Helvetica Neue. It is the font of science and the information age, with a precision and a purposeful neutrality that commands respect. Its clean confidence makes it ideal for our Watson product design.  
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
 
-**Visual Examples:**
+**Visual Example:**  
 1. List of acceptable weights: roman, medium, bold, light, italic.
 
 ### Typographic Scale
 IBM Watson uses modular type scales to create harmonious proportions and structure. Whenever possible, use a visual type scale to establish balance and determine relationships between font sizes.
 
-**Visual Examples:**
+**Visual Examples:**  
 1. Rendered h1, h2, h3 tags displaying type scale 
 
-**Resources:** IBM Design examples for typographic scale
+**Resources:**  
+IBM Design examples for typographic scale
 
 ### Cross-Platform Fontstack Options
 Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
@@ -33,17 +34,18 @@ Android options: font-family: "Roboto";
 ## Color
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
 
-**Visual example:**
+**Visual example:**  
 1. list of Watson colors, HEX codes
 
-**Resources:** .ASE File
+**Resources:**  
+.ASE File
 
 ### Choosing Your Color Palette
 The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand across all user experiences. Carefully choose colors that reinforce Watson's personality (link to personality) and set the tone of your product.
 
 Color is a powerful communication tool to determine hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors. It is essential to understand color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, and cool colors can feel soothing.
 
-**Visual example:**
+**Visual example:**  
 1. color hierarchy chart
 
 ![Color Hierarchy Chart](https://cloud.githubusercontent.com/assets/9538528/6619682/e72e93d6-c899-11e4-92bf-68a51e87ef21.png)
@@ -56,8 +58,8 @@ Less than 18 px normal or 14 px bold must meet a 4.5 to 1 foreground to backgrou
 Greater or equal to 18 px normal or 14 px bold must meet a 3 to 1 foreground to background color ratio
 Link text must stand out from adjacent text by a 3 to 1 ratio (if it is only set apart by color).
 
-**Resources:** 
-1. Link to IBM Design accessibility recommendations for color values
+**Resources:**  
+1. Link to IBM Design accessibility recommendations for color values  
 2. Link to Designer Checklist
 
 ## Iconography
@@ -66,4 +68,5 @@ The IBM Design Language offers three types of iconography to address a variety o
 **Visual Example**  
 1. Preview of IBM Design Icons
  
-**Resources:** .ZIP folder
+**Resources:**  
+.ZIP folder
