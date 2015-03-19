@@ -1,3 +1,4 @@
+# Cardsorting
 I spent two days conducting card sorting exercises with 11 different visual designers, developers, and user experience designers. They sorted cards that included all of the Library's parts including: guidelines, principles, style guide parts, and HTML elements. For the first part of the sorting, I asked them to create the most intuitive groupings of parts, and then create their own names for each category. For the second part of the exercise, I asked them to look at the categories that we're considering and see how they would reorganize their groupings and apply the categories.
 
 The first insight that came out of card sorting is that "Style Guide" has a very common understanding amongst all testers, and that it unanimously includes at least: Typography, Color Palettes, and Icons. It could also include Language and Animation, but that was not as common across the board.
@@ -30,3 +31,29 @@ The third broke all the parts into a General Principles, Design, and Code silos.
 ![](https://cloud.githubusercontent.com/assets/5400092/6719529/2d8fee44-cd89-11e4-8a4f-3cfab1459760.png)
 
 I'll be conducting a mini-workshop tomorrow to align the team on their mental models of the Information Architecture and create a solid IA moving forward for us to test with the Beta 2 milestone.
+
+# Team Workshop
+**IA Research Playback**
+I started by sharing a keynote of my insights from card sorting with our users (mostly the same as the info above). We discussed the different pros and cons of each of the suggested organizations, and also discussed the Content Modeling and "Pattern" insights.
+
+**Original Team Ideas**
+After reviewing the research, we shared our ideal layouts that we drew before the meeting, and edited them based on the research insights.
+![](https://cloud.githubusercontent.com/assets/5400092/6739407/6cc42266-ce46-11e4-8d9f-54f2660c4910.jpg)
+
+**Discussion and Deliberation**
+We then discussed the differences, making a decision as a team about which direction to test first. We also talked about future ideas for layout versus the initial IA for the May launch. Ideally, we would direct the user based on a search of what they're trying to accomplish, but we will not have this functionality for the first round. Here are sketches of some of the other conversation:
+![](https://cloud.githubusercontent.com/assets/5400092/6739412/70c65e4c-ce46-11e4-8121-b279e587cace.jpg)
+![](https://cloud.githubusercontent.com/assets/5400092/6738786/3ddc0e72-ce42-11e4-9e8f-204fa94a04a0.jpg)
+
+**Final IA Direction**
+Based on research and our discussion, we decided as a team to move forward with this IA structure:
+![](https://cloud.githubusercontent.com/assets/5400092/6739413/72b41afa-ce46-11e4-8a12-b12cee538c28.jpg)
+The Principles will be on the "home" page of the website and the Guidelines and UI Patterns will be their own page with long-scrolling, progressively-loaded content.
+
+**Content Modeling**
+![](https://cloud.githubusercontent.com/assets/5400092/6738779/3682be14-ce42-11e4-924d-d6d29e46fec1.jpg)
+Another thing that came out of this meeting is the realization that we don't know how to functionally create the Content Modeling system we need. Our goal is to have a complete set of information for each section that different pages can use different parts of. 
+
+An example is the Motion Guidelines (not actual, just example)- it will have an introduction, default levels, rendered examples, and code snippets. On the Guideline page we will show the introduction and rendered examples, on the UI Pattern page we will show all of the information in documentation.
+
+How do we set this up? What kind of file format do we need to use? Let's get started on this now so that we have the flexible pieces we need for smooth sailing when we implement this.
