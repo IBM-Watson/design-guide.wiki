@@ -23,7 +23,7 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 **Resources:** .ASE File 
 
 ### Choosing Your Color Palette
-The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product. The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Use ample white space and neutrals to create balance and direct users' attention. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without  additional colors. Use color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, cool colors can feel soothing. When choosing colors for desktop experiences, it is important to adhere to the IBM Design Language recommendations for accessibility. 
+The IBM Watson color system consists of a set of primary colors and secondary colors, with additional color values as support. The colors chosen for IBM Watson are flexible distinguish Watson as a brand. Carefully choose colors that reinforce the personality and set the tone of your product. The balance of color usage is important to in order to align and unify communications with the IBM Watson visual expression. Use ample white space and neutrals to create balance and direct users' attention. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without  additional colors. Use color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, cool colors can feel soothing. 
 
 **Visual example:**  
 1. color hierarchy chart  
@@ -31,7 +31,8 @@ The IBM Watson color system consists of a set of primary colors and secondary co
 ![Color Hierarchy Chart](https://cloud.githubusercontent.com/assets/9538528/6619682/e72e93d6-c899-11e4-92bf-68a51e87ef21.png)
 Choose a primary color, a secondary color, and an accent color. Balance with ample white space for emphasis to help your users make clear decisions.
 
-2. warm palette vs cool palette or light palette vs dark palette
+### Accessibility
+When choosing colors for desktop experiences, it is important to adhere to the IBM Design Language recommendations for accessibility. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
 
 **Resources:** Link to IBM Design accessibility recommendations for color values
 
