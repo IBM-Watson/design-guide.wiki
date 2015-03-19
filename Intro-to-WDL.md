@@ -8,7 +8,7 @@ The Watson Design Library provides guidelines and assets for designing and build
 
 
 ### Design Values
-Humane? ("The bar for natural interaction is human standards." – Brad Becker)
+Humane? ("The bar for natural interaction in human standards." – Brad Becker)
 
 Helpful?
 
