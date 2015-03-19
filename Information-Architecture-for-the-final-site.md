@@ -33,24 +33,30 @@ The third broke all the parts into a General Principles, Design, and Code silos.
 I'll be conducting a mini-workshop tomorrow to align the team on their mental models of the Information Architecture and create a solid IA moving forward for us to test with the Beta 2 milestone.
 
 # Team Workshop
+
 **IA Research Playback**
+
 I started by sharing a keynote of my insights from card sorting with our users (mostly the same as the info above). We discussed the different pros and cons of each of the suggested organizations, and also discussed the Content Modeling and "Pattern" insights.
 
 **Original Team Ideas**
+
 After reviewing the research, we shared our ideal layouts that we drew before the meeting, and edited them based on the research insights.
 ![](https://cloud.githubusercontent.com/assets/5400092/6739407/6cc42266-ce46-11e4-8d9f-54f2660c4910.jpg)
 
 **Discussion and Deliberation**
+
 We then discussed the differences, making a decision as a team about which direction to test first. We also talked about future ideas for layout versus the initial IA for the May launch. Ideally, we would direct the user based on a search of what they're trying to accomplish, but we will not have this functionality for the first round. Here are sketches of some of the other conversation:
 ![](https://cloud.githubusercontent.com/assets/5400092/6739412/70c65e4c-ce46-11e4-8121-b279e587cace.jpg)
 ![](https://cloud.githubusercontent.com/assets/5400092/6738786/3ddc0e72-ce42-11e4-9e8f-204fa94a04a0.jpg)
 
 **Final IA Direction**
+
 Based on research and our discussion, we decided as a team to move forward with this IA structure:
 ![](https://cloud.githubusercontent.com/assets/5400092/6739413/72b41afa-ce46-11e4-8a12-b12cee538c28.jpg)
 The Principles will be on the "home" page of the website and the Guidelines and UI Patterns will be their own page with long-scrolling, progressively-loaded content.
 
 **Content Modeling**
+
 ![](https://cloud.githubusercontent.com/assets/5400092/6738779/3682be14-ce42-11e4-924d-d6d29e46fec1.jpg)
 Another thing that came out of this meeting is the realization that we don't know how to functionally create the Content Modeling system we need. Our goal is to have a complete set of information for each section that different pages can use different parts of. 
 
