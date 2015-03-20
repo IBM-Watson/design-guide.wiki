@@ -69,3 +69,6 @@ How do we set this up? What kind of file format do we need to use? Let's get sta
 Hosted here: http://pages.design.ibm.com/kemcelroy/watson-design-library-wireframe/master/ui_patterns.html
 
 I will be testing user flows through this prototype Friday afternoon and Monday morning. 
+
+We also discussed how to create our responsive navigation without using a hamburger menu. Here is our initial idea:
+![](https://cloud.githubusercontent.com/assets/5400092/6759322/204b4082-cf0d-11e4-8cb7-98220d0ff35c.jpg)
