@@ -66,7 +66,13 @@ Link text must stand out from adjacent text by a 3 to 1 ratio (if it is only set
 The IBM Design Language offers three types of iconography to address a variety of scenarios in which a visual representation is valuable to the user. Each icon will have assigned concepts it represents.
 
 **Visual Example**  
-1. Preview of IBM Design Icons
- 
+1. Preview of IBM Design Icons  
+
 **Resources:**  
-.ZIP folder
+1. Link to Internal IBM Design Language Icon set (https://design.ibm.com/icon-library/)
+
+### Building Icons
+When designing icons of your own, apply some basic building blocks to achieve harmony.  Use geometric shapes to maintain consistency among various icons.  Just the right amount of padding can ensure icons look similar in different sizes.  Use sharp, technical outlines to evoke a sense of clarity and accuracy.  Finish the icon off with a balancing solid for a sense of stability.
+
+**Resources:**
+1. Link to provided icon builder grid template (http://www.ibm.com/design/language/downloads/IconBuilder-v1.zip)
