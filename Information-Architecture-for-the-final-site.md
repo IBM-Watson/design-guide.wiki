@@ -63,3 +63,9 @@ Another thing that came out of this meeting is the realization that we don't kno
 An example is the Motion Guidelines (not actual, just example)- it will have an introduction, default levels, rendered examples, and code snippets. On the Guideline page we will show the introduction and rendered examples, on the UI Pattern page we will show all of the information in documentation.
 
 How do we set this up? What kind of file format do we need to use? Let's get started on this now so that we have the flexible pieces we need for smooth sailing when we implement this.
+
+# Wireframing and testing the initial IA
+
+Hosted here: http://pages.design.ibm.com/kemcelroy/watson-design-library-wireframe/master/ui_patterns.html
+
+I will be testing user flows through this prototype Friday afternoon and Monday morning. 
