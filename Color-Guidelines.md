@@ -13,7 +13,7 @@ Choose a primary color, a secondary color, and an accent color. Use additional c
 
 Color is a powerful communication tool to determine hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors. It is essential to understand color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, and cool colors can feel soothing.
 
-**Visual example:**
+**Visual example:**  
 1. Color hierarchy: Light Palette
 
 ![wdl-color-hierarchy-light-02](https://cloud.githubusercontent.com/assets/9538528/6784726/6f37ee5e-d14f-11e4-83f0-ac124e2b3eda.png)  
