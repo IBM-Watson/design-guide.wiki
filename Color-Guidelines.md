@@ -8,7 +8,7 @@ The IBM Watson color system consists of a set of primary colors and secondary co
 
 **Visual example:** (Sass attributes are placeholders)
 
-![wdl-color-examples-05](https://cloud.githubusercontent.com/assets/9538528/6784694/44d0377a-d14f-11e4-9008-c6a34e06e565.png)  
+![wdl-color-examples-v2-05](https://cloud.githubusercontent.com/assets/9538528/6787925/f7eaa1d8-d163-11e4-998f-f4819b8e208c.png)  
 Choose a primary color, a secondary color, and an accent color. Use additional color values and neutrals from the IBM Design color palette as needed.
 
 Color is a powerful communication tool to determine hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors. It is essential to understand color psychology to evoke desired feelings or moods from users. For example, while warm colors can impress a sense of energy, and cool colors can feel soothing.
