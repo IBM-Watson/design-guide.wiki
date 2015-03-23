@@ -4,6 +4,11 @@ Designers use them.
 Designers remember them.  
 
 ---
+### Taglines based on the ["6 Universal Experiences"]
+1. Get Started
+2. Everyday Use
+3. Get Support
+
 ### Mildly Cheesy (But Memorable!) Transportation-Themed Taglines
 1. Give the user a set of cognitive training wheels.  
 2. Sophisticated technology, ready for a novice driver.  
@@ -45,3 +50,5 @@ _Enable the user to maintain control when it's wanted. Watson experiences should
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos if the user wants to try something else.
 - Support users with visual design and copy that indicate collaboration or a conversation. Demonstrate that users learn from Watson, and at the same time, Watson learns from them.
 - Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
+
+["6 Universal Experiences"]:http://www.ibm.com/design/language/framework/experience.shtml
