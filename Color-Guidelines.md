@@ -18,10 +18,10 @@ Color is a powerful communication tool to determine hierarchy on a page. Use amp
 
 ![wdl-color-hierarchy-light-02](https://cloud.githubusercontent.com/assets/9538528/6784726/6f37ee5e-d14f-11e4-83f0-ac124e2b3eda.png)  
 Primary: Blue 60, Secondary: Orange 50, Accent: Teal 40  
-*When possible, use a neutral value as a background color instead of pure white*
+*When possible, use a neutral value as a background color instead of pure white.*
 
 
 2. Color hierarchy: Dark Palette
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
 Primary: Blue 40, Secondary: Orange 30, Accent: Teal 40  
-*When possible, use a grey value as a background color instead of pure black*
+*When possible, use a grey value as a background color instead of pure black.*
