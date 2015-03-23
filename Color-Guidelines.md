@@ -17,8 +17,6 @@ Color is a powerful communication tool to determine hierarchy on a page. Use amp
 1. Color hierarchy: Light Palette
 
 ![wdl-color-hierarchy-light-02](https://cloud.githubusercontent.com/assets/9538528/6784726/6f37ee5e-d14f-11e4-83f0-ac124e2b3eda.png)  
-65% Neutral, 20% Primary color, 10% Secondary color, 5% Accent colors
 
 2. Color hierarchy: Dark Palette
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
-65% Neutral, 20% Primary color, 10% Secondary color, 5% Accent colors
