@@ -1,5 +1,7 @@
-## Animation Guidelines
+## Animation Documentation
 - - -
+
+## Metaphor
 The metaphor for animation comes from the IBM Design Language metaphor *elegant machine motion*. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
 
 
