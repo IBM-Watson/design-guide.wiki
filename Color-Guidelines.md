@@ -3,8 +3,14 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 
 **Resources:** .ASE File and link to IBM Design colors (http://www.ibm.com/design/language/framework/visual/color.shtml)
 
+### Colors for Watson
+The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed to support the Watson brand attributes,  reinforce Watson's personality (link to personality), and set the tone of your product. 
+
+**Visual Examples:**  
+List Blue 60, Orange 50, and Teal 60 (including word associations)
+
 ### Choosing A Color Palette
-The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. Carefully choose colors that reinforce Watson's personality (link to personality) and set the tone of your product. Choose a primary color, a secondary color, and an accent color. Use additional color values and neutrals from the IBM Design color palette as needed. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors.
+Choose a primary color, a secondary color, and an accent color. Additional tints and shades of your palette can help to unify your design. These values can add variety to your palette without additional colors. Use the IBM Design Language is available for a wider variety of colors, values, and neutrals.
 
 **Visual example:** (Sass attributes are placeholders)
 
@@ -18,10 +24,10 @@ Color is a powerful communication tool to determine hierarchy on a page. Use amp
 
 ![wdl-color-hierarchy-light-02](https://cloud.githubusercontent.com/assets/9538528/6784726/6f37ee5e-d14f-11e4-83f0-ac124e2b3eda.png)  
 Primary: Blue 60, Secondary: Orange 50, Accent: Teal 40  
-*When possible, use a neutral value as a background color instead of pure white.*
+*Consider users who are sensitive to brightness and high contrast colors by using a neutral value as a background color instead of pure white.*
 
 
 2. Color Application: Dark Palette
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
 Primary: Blue 30, Secondary: Orange 30, Accent: Teal 30  
-*When possible, use a grey value as a background color instead of pure black.*
+*Consider users who are sensitive to brightness and high contrast colors by using a grey value as a background color instead of pure black.*
