@@ -10,11 +10,10 @@
           * Link to IBM Design specific page
           * **Sub-Section title**
                * Intro paragraph about section
-               * Images supporting paragraph
                * Link to IBM Design specific page
                * Visual Example: rendered view of section part
                * Code snippet of section part
-			* and/or Link to element or component
+	       * and/or Link to element or component
           	* Supporting Principle box reference (if needed)
 
 
@@ -75,7 +74,7 @@
                * paragraph about that
                * visual example: animation
                * Link to element or component of that animation
-          * **Another specific?e**
+          * **Another specific?**
                * paragraph about that
                * visual example: animation
                * Link to element or component of that animation
