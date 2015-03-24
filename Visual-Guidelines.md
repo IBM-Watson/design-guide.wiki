@@ -17,7 +17,7 @@ Per IBM Design (link to IBM guidelines on typography): as a rule and wherever po
 ### Typographic Scale
 IBM Design Language recommends using modular type scales to create harmonious proportions and structure; IBM Watson uses a subset of those scales. Whenever possible, use Major Third or Perfect Forth to establish balance and determine relationships between font sizes.
 
-**Resources:** link to IBM Design for typographic scale
+**Resources:** link to IBM Design for typographic scale (http://www.ibm.com/design/language/framework/visual/typography.shtml)
 
 ### Cross-Platform Fontstack Options
 Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, Arial, sans-serif;
@@ -28,7 +28,7 @@ Android options: font-family: "Roboto";
 ## Color
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
 
-**Resources:** .ASE File and link to IBM Design colors
+**Resources:** .ASE File and link to IBM Design colors (http://www.ibm.com/design/language/framework/visual/color.shtml)
 
 ### Choosing A Color Palette
 The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. Carefully choose colors that reinforce Watson's personality (link to personality) and set the tone of your product. Choose a primary color, a secondary color, and an accent color. Use additional color values and neutrals from the IBM Design color palette as needed. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors.
