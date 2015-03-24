@@ -50,7 +50,7 @@ Primary: Blue 60, Secondary: Orange 50, Accent: Teal 40
 
 2. Color hierarchy: Dark Palette
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
-Primary: Blue 40, Secondary: Orange 30, Accent: Teal 40  
+Primary: Blue 30, Secondary: Orange 30, Accent: Teal 30  
 *When possible, use a grey value as a background color instead of pure black.*
 
 ### Accessibility
