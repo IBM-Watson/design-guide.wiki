@@ -26,7 +26,7 @@ Apple Watch: font-family: “San Francisco”; (add this? @una)
 iOS: font-family: "Helvetica Neue";  
 Android options: font-family: "Roboto";
 
-## Color
+### Color
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
 
 **Resources:** .ASE File and link to IBM Design colors (http://www.ibm.com/design/language/framework/visual/color.shtml)
