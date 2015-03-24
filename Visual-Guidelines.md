@@ -7,7 +7,7 @@
 Typography is the vehicle that delivers content to interfaces. It sets the visual tone for the entire Watson experience. Text is largely differentiated by size and weight, keeping other properties the same or similar, differentiating only when necessary for the sake of clarity.
 
 ### Helvetica Neue for IBM
-Per IBM Design (link to IBM guidelines on typography): as a rule and wherever possible, use Helvetica Neue. It is the font of science and the information age, with a precision and objectivity that commands respect.  We lean on Helvetica Neue to do the hard work of conveying information, specifications and the basics. Its clean confidence makes it ideal for our product design. IBM Watson recommends choosing no more than 4 font weights per product.
+Per IBM Design (link to IBM guidelines on typography): as a rule and wherever possible, use Helvetica Neue. It is the font of science and the information age, with a precision and objectivity that commands respect.  We lean on Helvetica Neue to do the hard work of conveying information, specifications and the basics. Its clean confidence makes it ideal for our product design. IBM Watson recommends choosing no more than 4 font weights per product.  
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
 
 **Visual Examples:**  
