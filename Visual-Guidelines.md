@@ -31,7 +31,7 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 **Resources:** .ASE File and link to IBM Design colors
 
 ### Choosing A Color Palette
-The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. Carefully choose colors that reinforce Watson's personality (link to personality) and set the tone of your product. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors. Choose a primary color, a secondary color, and an accent color. Use additional color values and neutrals from the IBM Design color palette as needed. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors.
+The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. Carefully choose colors that reinforce Watson's personality (link to personality) and set the tone of your product. Choose a primary color, a secondary color, and an accent color. Use additional color values and neutrals from the IBM Design color palette as needed. Use tints and shades of your primary or secondary colors to unify your design. These values can add variety to your palette without additional colors.
 
 **Visual example:** (Sass attributes are placeholders)
 
