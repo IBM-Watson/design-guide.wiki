@@ -6,9 +6,6 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 ### Choosing Your Color Palette
 The IBM Watson color system consists of a set of primary colors and secondary colors, with additional supporting color values. The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. Carefully choose colors that reinforce Watson's personality (link to personality) and set the tone of your product.
 
-[Watson Color Palette] website  
-[Watson Color Palette.ase]
-
 **Visual example:** (Sass attributes are placeholders)
 
 ![wdl-color-examples-v2-05](https://cloud.githubusercontent.com/assets/9538528/6787925/f7eaa1d8-d163-11e4-998f-f4819b8e208c.png)  
@@ -26,8 +23,5 @@ Primary: Blue 60, Secondary: Orange 50, Accent: Teal 40
 
 2. Color hierarchy: Dark Palette
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
-Primary: Blue 40, Secondary: Orange 30, Accent: Teal 40  
+Primary: Blue 30, Secondary: Orange 30, Accent: Teal 30  
 *When possible, use a grey value as a background color instead of pure black.*
-
-[Watson Color Palette]:http://pages.design.ibm.com/rlhammon/watson-color-palettes/master/palette_final.html
-[Watson Color Palette.ase]:https://releaseblueprints.ibm.com/download/attachments/55774213/WatsonPalette.ase?version=1&modificationDate=1427146869450
