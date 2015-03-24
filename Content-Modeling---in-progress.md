@@ -1,6 +1,49 @@
 # Content Modeling
 
+### Principles
  
+ * **Introduction to the Design Library**
+ 	* paragraph of introducing what Watson is
+ 	* paragraph about what the Library is
+ 	
+ * **Values**
+ 	* paragraph about high-level values of Watson Design
+ 	* **Helpful**
+ 		* paragraph about "Helpful"
+ 		* visual example
+ 	* **Heroic**
+ 		* paragraph about "Heroic"
+ 		* visual example
+ 	* **Humane**
+ 		* paragraph about "Humane"
+ 		* visual example
+ 		
+ * **Design Principles** 
+	* short paragraph about what Design Principles are
+    * **Principle name**
+          * short description to be used in "supporting principle" boxes
+          * catchy title
+          * One sentence supporting description
+          * Actionable insight
+          	* 1-2 sentence description
+          	* visual example
+          * Actionable insight
+          	* 1-2 sentence description
+          	* visual example
+          * Actionable insight
+          	* 1-2 sentence description
+          	* visual example 
+          	
+* **Personality** 
+	* short paragraph about Watson's personality
+	* visual example of personality
+	* Link to visuals
+	* Link to Copy Guidelines
+
+
+
+### Guidelines
+
 * **Guideline General title** 
 	* (need description?)
     * **Section title**
@@ -13,8 +56,19 @@
                * Link to IBM Design specific page
                * Visual Example: rendered view of section part
                * Code snippet of section part
-	       * and/or Link to element or component
+	       	* and/or Link to element or component
           	* Supporting Principle box reference (if needed)
+
+
+### UI Patterns
+
+* **Pattern General title** 
+	* intro paragraph about the type of pattern (e.g. element, component, or layout)
+    * **Individual title**
+          * short description (if necessary, for the site)
+          * Visual Example: rendered code
+          * Code snippet
+	      * Link to supporting Guideline (if needed)
 
 
 
@@ -85,13 +139,17 @@
      	* Intro paragraph for gesture
      	* Link to IBM DL: .ASE file for color palette
 
-     * **Signature Patterns**
-		* paragraph about Signature Patterns
+     * **Signature Interactions**
+		* paragraph about Signature Interactions
      	* **Avatar**
      		* paragraph about the avatar
      		* link to Avatar Component
      	* **Asking Watson**
+	     	* paragraph about asking Watson
+     		* link to askingn Watson component
      	* **Returning Results**
+     		* paragraph about returning results
+     		* link to returning results component
 
      	
 * **Branding Guidelines**
@@ -111,3 +169,4 @@
      * Intro paragraph about voice and tone for copywriting
      * Supporting Principle (reference) for copy
      * Link to Watson Marketing Voice assets?
+  
