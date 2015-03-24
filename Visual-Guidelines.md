@@ -54,10 +54,10 @@ Primary: Blue 40, Secondary: Orange 30, Accent: Teal 40
 *When possible, use a grey value as a background color instead of pure black.*
 
 ### Accessibility
-When choosing colors and contrast ratios for typography it is important to adhere to the IBM Design Language recommendations for accessibility. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
+When choosing colors and contrast ratios for typography it is important to adhere to the IBM Design Language recommendations for accessibility, as we must meet WCAG 2.0 AA requirements. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
 
-**Resources:**  
-1. Link to IBM Design accessibility recommendations for color values  
+**Resources:** 
+1. Link to IBM Design accessibility recommendations for color values
 2. Link to Designer Checklist
 
 ## Iconography
