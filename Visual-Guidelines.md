@@ -4,31 +4,25 @@
 
 
 ## Typography
-Typography is the vehicle that delivers content to interfaces. It sets the visual tone for the entire Watson experience. As a modern and clear display of our capabilities, our typographic stack is straightforward and on-brand. Text is largely differentiated by size and weight, keeping other properties the same or similar, differentiating only when necessary for the sake of clarity.
-
-**Visual Example:**  
-1. Helvetica Neue for IBM font stack code
+Typography is the vehicle that delivers content to interfaces. It sets the visual tone for the entire Watson experience. Text is largely differentiated by size and weight, keeping other properties the same or similar, differentiating only when necessary for the sake of clarity.
 
 ### Helvetica Neue for IBM
-As a rule and wherever possible, the typeface of choice should be Helvetica Neue. It is the font of science and the information age, with a precision and a purposeful neutrality that commands respect. Its clean confidence makes it ideal for our Watson product design.  
+Per IBM Design (link to IBM guidelines on typography): as a rule and wherever possible, use Helvetica Neue. It is the font of science and the information age, with a precision and objectivity that commands respect.  We lean on Helvetica Neue to do the hard work of conveying information, specifications and the basics. Its clean confidence makes it ideal for our product design. IBM Watson recommends choosing no more than 4 font weights per product.
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
 
-**Visual Example:**  
-1. List of acceptable weights: roman, medium, bold, light, italic.
+**Visual Examples:**  
+
+![screen shot 2015-03-23 at 3 50 33 pm](https://cloud.githubusercontent.com/assets/9538528/6790304/baddcf34-d174-11e4-8568-97ba55992e54.png)
 
 ### Typographic Scale
-IBM Watson uses modular type scales to create harmonious proportions and structure. Whenever possible, use a visual type scale to establish balance and determine relationships between font sizes.
+IBM Design Language recommends using modular type scales to create harmonious proportions and structure; IBM Watson uses a subset of those scales. Whenever possible, use Major Third or Perfect Forth to establish balance and determine relationships between font sizes.
 
-**Visual Examples:**  
-1. Rendered h1, h2, h3 tags displaying type scale 
-
-**Resources:**  
-IBM Design examples for typographic scale
+**Resources:** link to IBM Design for typographic scale
 
 ### Cross-Platform Fontstack Options
-Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, "Open Sans", Arial, sans-serif;  
-Apple Watch: font-family: “San Francisco”;  
-iOS: font-family: "Helvetica Neue";  
+Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, Arial, sans-serif;
+Apple Watch: font-family: “San Francisco”; (add this? @una)
+iOS: font-family: "Helvetica Neue";
 Android options: font-family: "Roboto";
 
 ## Color
@@ -60,11 +54,7 @@ Primary: Blue 40, Secondary: Orange 30, Accent: Teal 40
 *When possible, use a grey value as a background color instead of pure black.*
 
 ### Accessibility
-When choosing colors and contrast ratios for typography it is important to adhere to the IBM Design Language recommendations for accessibility, as we must meet WCAG 2.0 AA requirements. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
-
-Less than 18 px normal or 14 px bold must meet a 4.5 to 1 foreground to background color ratio
-Greater or equal to 18 px normal or 14 px bold must meet a 3 to 1 foreground to background color ratio
-Link text must stand out from adjacent text by a 3 to 1 ratio (if it is only set apart by color).
+When choosing colors and contrast ratios for typography it is important to adhere to the IBM Design Language recommendations for accessibility. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
 
 **Resources:**  
 1. Link to IBM Design accessibility recommendations for color values  
