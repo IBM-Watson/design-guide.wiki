@@ -12,7 +12,7 @@ When working with grids on the web, there are additional items that must be cons
 >
 > [Nathan Ford](http://alistapart.com/article/content-out-layout)
 
-Ratios can be used to help set the tone for compositions, choose one that makes sense for the type of content being displayed. Orderly, highly structured content or designs, like image galleries, may benefit from symmetric grids where each column is the same size. More organic content or designs, like a mixture of text and images, may benefit from asymmetric grids where column sizes are based on a harmonic ratio scale like the Golden Ratio. This can be especially powerful when the ratio is shared with our [typographic scale](/typography). Content or designs that are meant to be slightly chaotic may benefit from asymmetric grids where column sizes vary and are not directly tied to each other.
+Ratios can be used to help set the tone for compositions, choose one that makes sense for the type of content being displayed. Orderly, highly structured content or designs, like image galleries, may benefit from symmetric grids where each column is the same size. More organic content or designs, like a mixture of text and images, may benefit from asymmetric grids where column sizes are based on a harmonic ratio scale like the _golden ratio_; this can be especially powerful when the ratio is shared with our [typographic scale](/typography). Content or designs that are meant to be slightly chaotic may benefit from asymmetric grids where column sizes vary and are not directly tied to each other.
 
 ### Responsive Grids
 
