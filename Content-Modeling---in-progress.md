@@ -21,14 +21,16 @@
  * **Design Principles** 
 	* short paragraph about what Design Principles are
     * **Catchy Principle title**
-          * short description to be used in "supporting principle" boxes (on different page)
+          * short description to be used in "supporting principle" boxes (used elsewhere with link)
           * One sentence supporting description
           * Actionable insight
+          	* short description to be used in "supporting principle" boxes (used elsewhere with link)
           	* 1-2 sentence description
           	* visual example
           	
 * **Personality** 
-	* short paragraph about Watson's personality
+	* short description (used elsewhere with link) 
+	* paragraph about Watson's personality
 	* visual example of personality
 	* Link to visual Guideline that supports it
 	* Link to Copy Guidelines
@@ -40,17 +42,15 @@
 * **Guideline General title** (e.g. Style, Interaction, Branding, Copy)
 	* (need description?)
     * **Section title**
-          * short description (used elsewhere, if needed)
+          * short description (used elsewhere with link, if needed)
           * introduction description (shown on site)
-          * Supporting Principle box (inline on site, links to principles)
           * Link to IBM Design specific page
           * **Sub-Section title**
                * Intro paragraph about section
                * Link to IBM Design specific page
                * Visual Example: rendered view of section part
                * Code snippet of section part
-	       	* and/or Link to element or component
-          	* Supporting Principle box reference (if needed)
+               * and/or Link to element or component
 
 
 ### UI Patterns
@@ -59,10 +59,10 @@
 	* intro paragraph about the type of pattern (e.g. element, component, or layout)
 
 	* **Individual title**
-          * short description (if necessary, for the site)
+          * description, either short or long depending on pattern (if necessary, for the site)
           * Visual Example: rendered code
           * Code snippet
-	      * Link to supporting Guideline (if needed)
+          * Link to pattern Documentation README file in Github (if necessary)
 
 
 
