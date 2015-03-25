@@ -12,7 +12,7 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 
 **Visual Examples:**  
 
-![screen shot 2015-03-23 at 3 50 33 pm](https://cloud.githubusercontent.com/assets/9538528/6790304/baddcf34-d174-11e4-8568-97ba55992e54.png)
+![font-stack-example](https://cloud.githubusercontent.com/assets/9538528/6834864/d4d5925a-d304-11e4-8efb-0dfdd862b06f.png)
 
 ### Typographic Scale
 IBM Design Language recommends using modular type scales to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. As a rule of thumb, the content and user's browser size should inform type scaling choices. IBM Watson recommends choosing breakpoints at which contrast begins to interrupt readability, and scale appropriately. 
