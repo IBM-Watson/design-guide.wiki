@@ -50,7 +50,7 @@
                * Link to IBM Design specific page
                * Visual Example: rendered view of section part
                * Code snippet of section part
-               * and/or Link to element or component
+               * and/or Link to an element or component that uses it
 
 
 ### UI Patterns
