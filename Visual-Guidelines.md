@@ -31,11 +31,11 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 
 **Resources:** .ASE File and link to IBM Design colors (http://www.ibm.com/design/language/framework/visual/color.shtml)
 
-### Colors for Watson
+## Colors for Watson
 The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed to support the Watson brand attributes,  reinforce Watson's personality (link to personality), and set the tone of your product. 
 
 **Visual Examples:**  
-List Blue 60, Orange 50, and Teal 60 (including word associations)
+![screen shot 2015-03-25 at 10 53 22 am](https://cloud.githubusercontent.com/assets/9538528/6828717/34a7f6dc-d2dd-11e4-83a2-7d58303b4679.png)
 
 ### Choosing A Color Palette
 Choose a primary color, a secondary color, and an accent color. Additional tints and shades of your palette can help to unify your design. These values can add variety to your palette without additional colors. Use the IBM Design Language is available for a wider variety of colors, values, and neutrals.
