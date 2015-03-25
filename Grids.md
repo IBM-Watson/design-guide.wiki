@@ -16,7 +16,7 @@ Ratios can be used to help set the tone for compositions, choose one that makes 
 
 ### Responsive Grids
 
-When designing for the ever unstable medium of the web, care needs to be taken in order to ensure that our layouts work no mater the context. In order to do so, our grids need to be flexible and fluid, stretching and condensing to fill their space. At some points, though, our design or our content will no longer be displayed the way we would like. At this point we should change our grid to allow our content and design to be rearranged into a more optimal display.
+When designing for the ever evolving unstable medium of the web, care needs to be taken in order to ensure that our layouts work no mater the context. In order to do so, our grids need to be flexible and fluid, stretching and condensing to fill their space. At some points, though, our design or our content will no longer be displayed the way we would like. At this point we should change our grid to allow our content and design to be rearranged into a more optimal display.
 
 > Start with the small screen first, then expand until it looks like shit. TIME FOR A BREAKPOINT!
 >
