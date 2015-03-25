@@ -1,6 +1,6 @@
 # Grids
 
-Grids enforce proportion and constraint upon our designs, providing order and structure to our information. The best grid is specific to the content being displayed and the design being used, as it is an extension of both. When used correctly [a grid will enhance, balance and structure content](http://www.ibm.com/design/language/framework/visual/layout.shtml), so users can read and view the information with ease.
+Grids enforce proportion and constraint upon our designs, providing order and structure to our information. The best grid is specific to the content being displayed and the design being used, as it is an extension of both. When used correctly [a grid will enhance, balance, and structure content](http://www.ibm.com/design/language/framework/visual/layout.shtml), so users can read and view the information with ease.
 
 > Grids do not exist in a vacuum. They exist in relation to the content. We never start with a grid. We start with an idea which is then translated into a form, a structure.
 >
