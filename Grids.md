@@ -19,6 +19,7 @@ Ratios can be used to help set the tone for compositions, choose one that makes 
 When designing for the ever unstable medium of the web, care needs to be taken in order to ensure that our layouts work no mater the context. In order to do so, our grids need to be flexible and fluid, stretching and condensing to fill their space. At some points, though, our design or our content will no longer be displayed the way we would like. At this point we should change our grid to allow our content and design to be rearranged into a more optimal display.
 
 > Start with the small screen first, then expand until it looks like shit. TIME FOR A BREAKPOINT!
+>
 > [Stephen Hay](https://twitter.com/brad_frost/status/233263892191662081)
 
 When designing responsive grids, the smallest size should be designed for first. The point at which that design breaks is based on our content and design, not based on device sizes, so determining at what point to change the grid will likely require working in the medium being designed for. In the Web, this likely will mean low fidelity wireframing in code and browser with as close to real content as possible. Different combinations of types of content and content displays will likely require different breakpoints and different grids, sometimes as few as only requiring one grid for the whole range of displays, sometimes requiring multiple.
