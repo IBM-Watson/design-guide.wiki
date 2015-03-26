@@ -72,3 +72,21 @@ I will be testing user flows through this prototype Friday afternoon and Monday 
 
 We also discussed how to create our responsive navigation without using a hamburger menu. Here is our initial idea:
 ![](https://cloud.githubusercontent.com/assets/5400092/6759322/204b4082-cf0d-11e4-8cb7-98220d0ff35c.jpg)
+
+Feedback:
+- The menus started as closed, only showing the Section titles. Both visual designers immediately opened all of the menu Sections so they could see the sub-sections
+- A developer exclusively used the top navigation, and scrolled through the whole page to familiarize himself with the content
+- Developer was curious how the patterns will be organized into sub-sections
+- Developer didn't get a good idea of what the "Design Principles" were - issue will be resolved with visuals associated with each "Actionable Insight"
+- Visual designer really liked that the "Style Guide" was right on top of the Guidelines page, and she didn't even need to go to the left navigation
+- Visual designer looked for the avatar in "Animation" first, assuming it would be there bc it's animated
+- Both visual designers said they would peruse the site for first visit, but would immediately search for what they need upon return visits.
+- More detailed notes from the interviews are in the shared Evernote notebook.
+
+# Coded Prototype and User testing IA and navigation
+I used this updated, coded navigation to test the final site IA and navigation design: http://pages.design.ibm.com/kemcelroy/menu-test/master/
+
+Feedback:
+- very intuitive, almost all participants had no problem finding the specific content
+- One dev expected to find the grid in the "Layout" section of the UI Patterns - issue will be resolved with the short description of the "Layout" section
+- One visual designer had trouble finding the check box code because she didn't know what "Element", "Component", and "Layout" meant. - issue will be resolved with descriptions and having the content loaded on the screen
