@@ -29,7 +29,9 @@ Android options: font-family: "Roboto";
 ## Color
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
 
-**Resources:** .ASE File and link to IBM Design colors (http://www.ibm.com/design/language/framework/visual/color.shtml)
+**Resources:**  
+1. .ASE File  
+2. [IBM Design Color Guide](http://www.ibm.com/design/language/framework/visual/color.shtml)
 
 ## Colors for Watson
 The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed to support the Watson brand attributes,  reinforce Watson's personality (link to personality), and set the tone of your product. 
