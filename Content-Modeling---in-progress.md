@@ -21,15 +21,15 @@
  * **Design Principles** 
 	* short paragraph about what Design Principles are
     * **Catchy Principle title**
-          * short description to be used in "supporting principle" boxes (used elsewhere with link)
+          * short description and link back (reusable element)
           * One sentence supporting description
           * Actionable insight
-          	* short description to be used in "supporting principle" boxes (used elsewhere with link)
+          	* short description  and link back (reusable element)
           	* 1-2 sentence description
           	* visual example
           	
 * **Personality** 
-	* short description (used elsewhere with link) 
+	* short description and link back (reusable element) 
 	* paragraph about Watson's personality
 	* visual example of personality
 	* Link to visual Guideline that supports it
@@ -40,10 +40,10 @@
 ### Guidelines
 
 * **Guideline General title** (e.g. Style, Interaction, Branding, Copy)
-	* (need description?)
+	* (need description? needs discussion)
     * **Section title**
-          * short description (used elsewhere with link, if needed)
-          * introduction description (shown on site)
+          * short description and link back (reusable element)
+          * introduction description
           * Link to IBM Design specific page
           * **Sub-Section title**
                * Intro paragraph about section
