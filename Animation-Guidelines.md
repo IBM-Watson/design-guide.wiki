@@ -26,8 +26,16 @@ The metaphor for animation comes from the IBM Design Language metaphor elegant m
 * *Building entrances with fast exits.*
 
 ## Best Practices 
-* Outline of Interaction Guidelines
-* Link to Interaction Design Guidelines
+
+The Best Practices for motion are directly correlated to the [IBM Design Language - Information Architecture Guidelines](http://www.ibm.com/design/language/framework/interaction/information-architecture.shtml) 
+
+* Clarity 
+* Structure
+* Wayfinding
+* Consistency
+* Reduction
+* Correlation
+
 * Single & Sequence of Actions
 
 ## How to Prototype Animation
