@@ -1,10 +1,6 @@
 # Animation Guidelines
 
-## Metaphor
-
-The metaphor for animation comes from the IBM Design Language metaphor elegant machine motion. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
-
-*Insert Value Prop Here.*
+*Insert Value Prop & Intro Here.*
 
 ## Principles
 
@@ -21,23 +17,58 @@ The metaphor for animation comes from the IBM Design Language metaphor elegant m
 * *Delays are constant across similar content.*
 * *Technical: Easing & Delays*
 
-#### Delightful (??)
+#### Delightful (Entertaining?)
 * Moves with charisma, soul and a bit of magic
 * *Building entrances with fast exits.*
+
+## Foundations of Motion
+
+* Short Description
+* Introduction Description
+
+#### Speed
+
+Use the appropriate speed when elements move, appear or disappear. Movement that is too fast causes confusion, and movement that is too slow irritates people. Timing is crucial to convey the intent of the interface to your users.
+
+#### Easing
+
+Movement never stops and starts all at once. Everything has a natural acceleration and deceleration, also known as “slow in” and “slow out.” Even machine movements obey this rule. Ignoring it will make your interfaces feel cold and mechanical, but using it will make movements feel natural and fluid. For example, scrolling through lists on a mobile device uses easing to make it appear as though the scroll movement is governed by inertia.
+
+*See Animation Guidelines Documentation for the use of proper easing curves.*
+
+#### Hierarchy
+
+A motion hierarchy helps to create a path, or a motion layout, of the information on the screen, allowing the eye to focus on what’s important. The emphasis of motion should reflect the interactive intentions of the screen. Big, swift movements are more noticeable than small, slow movements. Don’t emphasize elements that are unimportant to the user. Motion should always support an interaction and never supersede it.
+
+## Motion Building Blocks
+
+* **Position**
+    * X
+    * Y
+    * Z - Depth
+* **Scale**
+* **Rotate**
+* **Opacity**
 
 ## Best Practices 
 
 The Best Practices for motion are directly correlated to the [IBM Design Language - Information Architecture Guidelines](http://www.ibm.com/design/language/framework/interaction/information-architecture.shtml) 
 
 * Clarity 
+    * The transition of states should provide clarity to the user.
 * Structure
+    * The animation should be structured
 * Wayfinding
 * Consistency
 * Reduction
 * Correlation
 
-
 Single & Sequence of Actions
+
+## Metaphor
+
+The metaphor for animation comes from the IBM Design Language metaphor elegant machine motion. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
+
 
 ## How to Prototype Animation
 To implement animation within the design process here are some methods that can be used at different stages of the process.
@@ -67,37 +98,5 @@ Below are a few common tools used to prototype animation for interfaces.
 3. Test Movement & Timing
 4. Refine
 
-## Foundations of Motion
 
-* Short Description
-* Introduction Description
-
-#### Speed
-
-Use the appropriate speed when elements move, appear or disappear. Movement that is too fast causes confusion, and movement that is too slow irritates people. Timing is crucial to convey the intent of the interface to your users.
-
-#### Easing
-
-Movement never stops and starts all at once. Everything has a natural acceleration and deceleration, also known as “slow in” and “slow out.” Even machine movements obey this rule. Ignoring it will make your interfaces feel cold and mechanical, but using it will make movements feel natural and fluid. For example, scrolling through lists on a mobile device uses easing to make it appear as though the scroll movement is governed by inertia.
-
-*See Animation Guidelines Documentation for the use of proper easing curves.*
-
-#### Hierarchy
-
-A motion hierarchy helps to create a path, or a motion layout, of the information on the screen, allowing the eye to focus on what’s important. The emphasis of motion should reflect the interactive intentions of the screen. Big, swift movements are more noticeable than small, slow movements. Don’t emphasize elements that are unimportant to the user. Motion should always support an interaction and never supersede it.
-
-## Building Blocks
-
-* **Position**
-    * Tab Bar Example
-* **Slide**
-    * Notification Example
-* **Bounce**
-    * App Icons Hopping Example
-* **Scale**
-    * Infographic Example
-* **Expand & Contract**
-    * Search Dropdown Example
-* **Z-Depth**
-    * Reorder Example
 
