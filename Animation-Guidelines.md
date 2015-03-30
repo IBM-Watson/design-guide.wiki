@@ -36,7 +36,8 @@ The Best Practices for motion are directly correlated to the [IBM Design Languag
 * Reduction
 * Correlation
 
-* Single & Sequence of Actions
+
+Single & Sequence of Actions
 
 ## How to Prototype Animation
 To implement animation within the design process here are some methods that can be used at different stages of the process.
