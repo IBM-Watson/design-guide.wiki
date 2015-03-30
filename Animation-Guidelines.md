@@ -48,6 +48,8 @@ In betweens are the states that live between two wireframe screens. Think about 
 * Does this add value to the interaction?
 
 #### Tools
+Below are a few common tools used to prototype animation for interfaces.
+ 
 * **Sketching (Low Fidelity - Low Interaction)**
     * Animation can be prototyped as soon as you have sketches of an interface. Sketching in-betweens can provide an idea of how the interface will transition from ones state to the other.
 * **Keynote (Mid Fidelity - Medium Interaction)**
