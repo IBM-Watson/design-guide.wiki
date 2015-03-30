@@ -1,0 +1,92 @@
+# Animation Guidelines
+
+## Metaphor
+
+The metaphor for animation comes from the IBM Design Language metaphor elegant machine motion. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
+
+*Insert Value Prop Here.*
+
+## Principles
+
+* *Short Description*
+* *Introduction Description*
+
+#### Efficient
+* Moves with maximum Precision and Productivity
+* *It moves to the point and quick.*
+* *Technical: Properties and Time*
+
+#### Graceful
+* Moves with elegant rhyme and rhythm
+* *Delays are constant across similar content.*
+* *Technical: Easing & Delays*
+
+#### Delightful (??)
+* Moves with charisma, soul and a bit of magic
+* *Building entrances with fast exits.*
+
+## Best Practices 
+* Outline of Interaction Guidelines
+* Link to Interaction Design Guidelines
+* Single & Sequence of Actions
+
+## How to Prototype Animation
+To implement animation within the design process here are some methods that can be used at different stages of the process.
+
+#### Design the in betweens
+In betweens are the states that live between two wireframe screens. Think about this as a “hero shot" - this "hero shot" informs the user with what is happening within the interface. When designing “hero shots” here are some of questions to ask yourself:
+* What are the similar elements between the screens and how do they change?
+* Does this add value to the interaction?
+
+#### Tools
+* **Sketching (Low Fidelity - Low Interaction)**
+    * Animation can be prototyped as soon as you have sketches of an interface. Sketching in-betweens can provide an idea of how the interface will transition from ones state to the other.
+* **Keynote (Mid Fidelity - Medium Interaction)**
+    * Keynote creates mid-fidelity animations by using magic move and other built in animation effects. With keynote one can begin to prototype and refine movement & timing of animations at an early stage.
+* **Axure (Mid Fidelity - Medium Interaction)**
+    * Axure creates mid-fidelity animations by using built in animation effects, similar to keynote timing of animations can be refined.
+* **After Effects (High Fidelity - Low Interaction)** 
+    * After Effects can create high fidelity animations but with no interaction. Its great for showing a high fidelity animation concept but can create animations that might not be feasible when it comes to production.
+* **CSS (High Fidelity - High Interaction)**
+    * CSS can create high fidelity animations with production ready interaction. CSS is great for both the prototyping and production of animations, which makes it a good tool for many steps in the process.
+
+#### Process
+1. Design animation
+2. Prototype
+3. Test Movement & Timing
+4. Refine
+
+## Foundations of Motion
+
+* Short Description
+* Introduction Description
+
+#### Speed
+
+Use the appropriate speed when elements move, appear or disappear. Movement that is too fast causes confusion, and movement that is too slow irritates people. Timing is crucial to convey the intent of the interface to your users.
+
+#### Easing
+
+Movement never stops and starts all at once. Everything has a natural acceleration and deceleration, also known as “slow in” and “slow out.” Even machine movements obey this rule. Ignoring it will make your interfaces feel cold and mechanical, but using it will make movements feel natural and fluid. For example, scrolling through lists on a mobile device uses easing to make it appear as though the scroll movement is governed by inertia.
+
+*See Animation Guidelines Documentation for the use of proper easing curves.*
+
+#### Hierarchy
+
+A motion hierarchy helps to create a path, or a motion layout, of the information on the screen, allowing the eye to focus on what’s important. The emphasis of motion should reflect the interactive intentions of the screen. Big, swift movements are more noticeable than small, slow movements. Don’t emphasize elements that are unimportant to the user. Motion should always support an interaction and never supersede it.
+
+## Building Blocks
+
+* **Position**
+    * Tab Bar Example
+* **Slide**
+    * Notification Example
+* **Bounce**
+    * App Icons Hopping Example
+* **Scale**
+    * Infographic Example
+* **Expand & Contract**
+    * Search Dropdown Example
+* **Z-Depth**
+    * Reorder Example
+
