@@ -25,6 +25,35 @@ Designers remember them.
 3. Offer Control (option A) | Personalize Experiences (option B)
 
 ---
+
+#### Principle 1 (new)  
+**Introduce Cognitive**  
+_Give first-time users a set of "cognitive training wheels" and continue to provide unobtrusive support as needed._  
+
+- Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
+- Educate the user throughout the experience without interrupting his or her workflow. Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
+- Reinforce cognitive behaviors with intelligent defaults and positive feedback in order to gradually adjust the user’s habits.
+
+
+#### Principle 2 (new)
+**Inform Interactions**  
+_Make it a smooth ride for a user by informing the user's interactions as they use Watson to discover valuable insights and perform desired tasks._  
+
+- Present insights as quickly as possible, with an indication of accuracy or obscurity.
+- Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes. Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
+- Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming. This technique, known as progressive disclosure, improves usability by displaying only the relevant information needed to complete a given task.
+
+
+#### Principle 3 (new)
+**Offer Control**  
+_Let the user choose to take the "highways or byways" by offering control when a user wants it. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
+
+- Denote a clear best path through the experience, while accommodating alternatives and seamless undos if the user wants to try something else.
+- Support users with visual design and copy that indicate collaboration or a conversation. Demonstrate that users learn from Watson, and at the same time, Watson learns from them.
+- Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
+
+---
+
 #### Principle 1 (as-is)  
 **Give the user a set of cognitive training wheels.**  
 _Introduce cognitive computing to first-time users and continue to provide unobtrusive support as needed._  
