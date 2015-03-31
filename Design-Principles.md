@@ -7,7 +7,7 @@ Designers remember them.
 ### Headings based on the "[6 Universal Experiences]"
 1. Get Started
 2. Everyday Use
-3. Get Support
+3. Get Support (option A) | Adaptive Control (option B)
 
 ### Mildly Cheesy (But Memorable!) Transportation-Themed Taglines
 1. Give the user a set of cognitive training wheels.  
@@ -19,11 +19,15 @@ Designers remember them.
 2. Explain what Watson is doing when it helps the user.
 3. Offer up control when the user wants it.
 
-### Short Headings
+### Short Headings (verb-oriented)
 1. Introduce Cognitive  
 2. Inform Interactions  
 3. Offer Control (option A) | Personalize Experiences (option B)
 
+### Short Headings (noun-oriented)
+1. Cognitive Onboarding
+2. Easy-to-Use Complexity
+3. "You" Experiences
 ---
 
 #### Principle 1 (new)  
