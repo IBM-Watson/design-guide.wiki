@@ -37,6 +37,8 @@ A motion hierarchy helps to create a path, or a motion layout, of the informatio
 
 ## Motion Building Blocks
 
+Motion building blocks are the properties that can be used to animate. These properties can used alone or combined to create animations.
+
 * **Position**
     * X
     * Y
@@ -50,15 +52,19 @@ A motion hierarchy helps to create a path, or a motion layout, of the informatio
 The Best Practices for motion are directly correlated to the [IBM Design Language - Information Architecture Guidelines](http://www.ibm.com/design/language/framework/interaction/information-architecture.shtml) 
 
 * Clarity 
-    * The transition of states should provide clarity to the user.
+    * The transition of states should be clear to the user, avoid abrupt choppy transitions.
 * Structure
     * The animation should be structured
 * Wayfinding
+    * Animation should provide a sense of direction and orients a user in place.
 * Consistency
+    * Animation should be consistent.
 * Reduction
+    * Don't animate too much.
 * Correlation
+    * Recommend parallel information to users, if things correlate they should feel that way via animation.
 
-Single & Sequence of Actions
+*Single & Sequence of Actions*
 
 ## Metaphor
 
@@ -68,7 +74,7 @@ The metaphor for animation comes from the IBM Design Language metaphor elegant m
 
 The fundamental movements are examples that show how the machine motion personality can be shown through animation.
 
-*INSERT Animated Examples*
+*Insert Animated Examples*
 
 ## How to Prototype Animation
 To implement animation within the design process here are some methods that can be used at different stages of the process.
@@ -97,5 +103,4 @@ Below are a few common tools used to prototype animation for interfaces.
 2. Prototype
 3. Test Movement & Timing
 4. Refine
-
 
