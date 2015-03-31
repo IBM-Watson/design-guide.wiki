@@ -50,7 +50,7 @@ Movement never stops and starts all at once. Everything has a natural accelerati
 
 #### Hierarchy
 
-A motion hierarchy helps to create a path, or a motion layout, of the information on the screen, allowing the eye to focus on what’s important. The emphasis of motion should reflect the interactive intentions of the screen. Big, swift movements are more noticeable than small, slow movements. Don’t emphasize elements that are unimportant to the user. Motion should always support an interaction and never supersede it.
+A motion hierarchy helps to create a path, or a motion layout, of the information on the screen, allowing the eye to focus on what’s important. Big, swift movements are more noticeable than small, slow movements. Don’t emphasize elements that are unimportant to the user. Motion should always support an interaction and never supersede it.
 
 
 ## Motion Building Blocks
