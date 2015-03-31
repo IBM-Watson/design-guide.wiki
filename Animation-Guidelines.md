@@ -21,7 +21,7 @@ The principles below are the fundamental ideas and concepts to help shape the an
 
 ## Foundations of Motion
 
-These are the underlying elements that need to be considered when producing high quality interface animation.
+These underlying elements need to be considered when producing high quality interface animation.
 
 #### Speed
 
