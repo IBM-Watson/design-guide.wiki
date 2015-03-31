@@ -1,13 +1,27 @@
 # Animation Guidelines
 
-Interaction design and motion design converse by leveraging time to benefit the overall user experience. Motion is a fundamental element of user experience design because it demonstrates the emotional reaction and vitality of the product. It gives non-verbal communication to the user; it is the body language of a product. Within software, motion is conveyed through the process of _animation_ – the illusion of movement through a sequence of images.
+Motion is a fundamental element of user experience design because it demonstrates the emotional reaction and vitality of the product. It gives non-verbal communication to the user; it is the body language of a product. Within software, motion is conveyed through the process of animation – the illusion of movement through a sequence of images.
 
 Motion design helps enhance communication throughout the design process from the rapid prototyping of scenarios and interfaces to final coded interface animations. This document will walk you through our methodologies and our process of creating animation for IBM software products.
 
+## Best Practices 
+
+The best practices for motion are directly correlated to the [IBM Design Language - Information Architecture Guidelines](http://www.ibm.com/design/language/framework/interaction/information-architecture.shtml) 
+
+* **Clarity** - The transition of states should be clear to the user, avoid abrupt choppy transitions.
+* **Structure** - Animation should move information based on user needs and behaviors.
+* **Wayfinding** - Animation should provide a sense of direction and orients a user in place.
+* **Consistency** -  Animation should be uniform within a mental model.
+* **Reduction** - Animation should be reduced to movements that are vital for the user.
+* **Correlation** - Animation provides parallel information to users, if items relate they should feel that way via animation.
+
+## Metaphor
+
+The metaphor for animation comes from the IBM Design Language metaphor _elegant machine motion_. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
 
 ## Principles
 
-The principles below are the fundamental ideas and concepts to help shape the animation being designed. 
+The principles below are the foundation of IBM's animation systems for software products. These principles shape the way animations will be designed.
 
 #### Efficient
 * Moves with maximum precision and productivity
@@ -21,9 +35,9 @@ The principles below are the fundamental ideas and concepts to help shape the an
 
 ## Foundations of Motion
 
-These underlying elements need to be considered when producing high quality interface animation.
+The foundations motion are concepts which drive the creation of interface animation.
 
-#### Speed
+#### Timing
 
 Use the appropriate speed when elements move, appear or disappear. Movement that is too fast causes confusion, and movement that is too slow irritates people. Timing is crucial to convey the intent of the interface to your users.
 
@@ -49,32 +63,11 @@ Motion building blocks are the properties that can be used to animate. These pro
 * **Rotate**
 * **Opacity**
 
-## Best Practices 
-
-The best practices for motion are directly correlated to the [IBM Design Language - Information Architecture Guidelines](http://www.ibm.com/design/language/framework/interaction/information-architecture.shtml) 
-
-* Clarity 
-    * The transition of states should be clear to the user; avoid abrupt, choppy transitions.
-* Structure
-    * Animation should move information based on user needs and behaviors.
-* Wayfinding
-    * Animation should provide a sense of direction and orient users to where they're at.
-* Consistency
-    * Animation should be uniform within a mental model.
-* Reduction
-    * Animation should be reduced to movements that are vital for the user.
-* Correlation
-    * Animation provides parallel information to users. If items relate they should feel that way via animation.
-
-*Single & Sequence of Actions*
-
-## Metaphor
-
-The metaphor for animation comes from the IBM Design Language metaphor _elegant machine motion_. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
+*Single & Sequence of Actions* - Combining these building blocks
 
 #### Fundamental Movements
 
-The fundamental movements are examples that demonstrate how the machine motion personality can be shown through animation.
+The fundemental movements are common animations seen within software products. The following examples show how the metaphor, principles, foundations and building blocks can be used to create IBM motion.
 
 *Insert Animated Examples*
 
@@ -105,4 +98,3 @@ Listed below are a few common tools used to prototype animation for interfaces.
 2. Prototype
 3. Test movement & timing
 4. Refine
-
