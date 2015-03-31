@@ -26,7 +26,7 @@ Designers remember them.
 
 ### Short Headings (noun-oriented)
 1. Cognitive Onboarding
-2. Easy-to-Use Complexity
+2. Easy-to-Use Complexity (option A) | Worth-it-to-Learn Complexity (option B)
 3. "You" Experiences
 
 ---
