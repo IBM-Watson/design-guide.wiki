@@ -54,15 +54,15 @@ The Best Practices for motion are directly correlated to the [IBM Design Languag
 * Clarity 
     * The transition of states should be clear to the user, avoid abrupt choppy transitions.
 * Structure
-    * The animation should be structured
+    * Animation should move information based on user needs and behaviors.
 * Wayfinding
     * Animation should provide a sense of direction and orients a user in place.
 * Consistency
-    * Animation should be consistent.
+    * Animation should be uniform within a mental model.
 * Reduction
-    * Don't animate too much.
+    * Animation should be reduced to movements that are vital for the user.
 * Correlation
-    * Recommend parallel information to users, if things correlate they should feel that way via animation.
+    * Animation provides parallel information to users, if items relate they should feel that way via animation.
 
 *Single & Sequence of Actions*
 
