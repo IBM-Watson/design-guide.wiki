@@ -1,11 +1,11 @@
 # Animation Guidelines
 
-*Insert Value Prop & Intro Here.*
+Interaction design and motion design converse through thinking in “time” to benefit the overall user experience. Motion Design helps enhance communication throughout the design thinking process from the rapid prototyping of scenarios and interfaces to final coded interface animations. Motion is a fundamental element of user experience design because its the emotional reaction and vitality of the product. It gives non verbal communication to the user; it is the body language of a product. Within software, motion is conveyed through the process of animation - the illusion of movement through a sequence of images. This document will walk you through our methodologies and process of creating animation for IBM software products.
+
 
 ## Principles
 
-* *Short Description*
-* *Introduction Description*
+The principles below are the fundamental ideas and concepts to help shape the animation being designed. 
 
 #### Efficient
 * Moves with maximum Precision and Productivity
@@ -17,14 +17,9 @@
 * *Delays are constant across similar content.*
 * *Technical: Easing & Delays*
 
-#### Delightful (Entertaining?)
-* Moves with charisma, soul and a bit of magic
-* *Building entrances with fast exits.*
-
 ## Foundations of Motion
 
-* Short Description
-* Introduction Description
+Below are the underlying elements that need to be considered when producing high quality animation.
 
 #### Speed
 
@@ -69,6 +64,11 @@ Single & Sequence of Actions
 
 The metaphor for animation comes from the IBM Design Language metaphor elegant machine motion. Elegant machine motion consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
 
+#### Fundamental Movements
+
+The fundamental movements are examples that show how the machine motion personality can be shown through animation.
+
+*INSERT Animated Examples*
 
 ## How to Prototype Animation
 To implement animation within the design process here are some methods that can be used at different stages of the process.
@@ -97,6 +97,5 @@ Below are a few common tools used to prototype animation for interfaces.
 2. Prototype
 3. Test Movement & Timing
 4. Refine
-
 
 
