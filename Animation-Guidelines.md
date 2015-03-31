@@ -1,6 +1,6 @@
 # Animation Guidelines
 
-Interaction design and motion design converse by leveraging time to benefit the overall user experience. Motion is a fundamental element of user experience design because it demonstrates the emotional reaction and vitality of the product. It gives non-verbal communication to the user; it is the body language of a product. Within software, motion is conveyed through the process of animation - the illusion of movement through a sequence of images.
+Interaction design and motion design converse by leveraging time to benefit the overall user experience. Motion is a fundamental element of user experience design because it demonstrates the emotional reaction and vitality of the product. It gives non-verbal communication to the user; it is the body language of a product. Within software, motion is conveyed through the process of _animation_: the illusion of movement through a sequence of images.
 
 Motion design helps enhance communication throughout the design process from the rapid prototyping of scenarios and interfaces to final coded interface animations. This document will walk you through our methodologies and our process of creating animation for IBM software products.
 
