@@ -28,6 +28,7 @@ Designers remember them.
 1. Cognitive Onboarding
 2. Easy-to-Use Complexity
 3. "You" Experiences
+
 ---
 
 #### Principle 1 (new)  
