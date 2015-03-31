@@ -70,9 +70,9 @@ Motion building blocks are the properties that can be used to animate. These pro
 *Single & Sequence of Actions* - Combining these building blocks
 
 
-## Fundamental Movements
+## Common Movements
 
-The fundemental movements are common animations seen within software products. The following examples show how the metaphor, principles, foundations and building blocks can be used to create IBM motion.
+The common movements are animations seen frequently within software products. The following examples show how the metaphor, principles, foundations and building blocks can be used to create IBM motion.
 
 *Insert Animated Examples*
 
