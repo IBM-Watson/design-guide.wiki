@@ -87,7 +87,7 @@ The common movements are animations seen frequently within software products. Th
 To implement animation within the design process, here are some methods that can be used at different stages of the process.
 
 #### Design the In-betweens
-_In-betweens_ are the states that live between two wireframe screens. Think about the motion that happens here as a “hero shot." _In-betweens_  are primary visual signal that informs the user about what is happening within the interface. When designing “hero shots” in the in-betweens, these are questions to ask yourself:
+_In-betweens_ are the states that live between two wireframe screens. Think about the motion that happens here as a “hero shot." _In-betweens_  are primary visual signal that informs the user about what is happening within the interface. When designing _in-betweens_, these are questions to ask yourself:
 * What are the similar elements between the screens and how do they change?
 * Does this add value to the interaction?
 
