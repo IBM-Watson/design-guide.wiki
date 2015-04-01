@@ -19,7 +19,7 @@ Ideals central to understanding Watson
 **Example**
   * Optional
   * Total: 1
-  * Type: link to image/video
+  * Type: absolute path to image/video
 
 ## Principle
 
@@ -50,7 +50,7 @@ Actionable conventions for designing for Watson
 **Example**
   * Optional
   * Total: 1
-  * Type: link to image/video
+  * Type: absolute path to image/video
 
 ## Guideline
 
@@ -66,7 +66,7 @@ Guidance around a specific subject
 **Description**
   * Required
   * Total: 1
-  * Type: long text (or, reference to external markdown file)
+  * Type: long text (or, relative reference to external markdown file)
 
 **Callout Text**
   * Required
@@ -76,7 +76,7 @@ Guidance around a specific subject
 **Section**
   * Required
   * Total: Minimum 1
-  * Type: long text (or, reference to external markdown file)
+  * Type: long text (or, relative reference to external markdown file)
 
 ## Pattern
 
