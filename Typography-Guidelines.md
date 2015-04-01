@@ -8,13 +8,12 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
 ### Typographic Scale
-IBM Design Language recommends using modular type scales to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px, and establishing breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
+The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px, and establishing breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
 
-**Visual Example:**  
-Headings shouldn’t overwhelm content.
+**Headings shouldn’t overwhelm content.**  
 Test headings and base text sizes in the browser to determine the appropriate headings and breakpoints for your user.
 
-Major Third with a breakpoint at 500px 
+**Major Third with a breakpoint at 500px**  
 When the browser gets wider than 500px, Headings adopt the Golden Ratio type scale to increse legibility for your user at larger screen sizes.
 
 **Resources:**
