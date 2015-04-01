@@ -6,9 +6,7 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.*
 
-**Visual Examples:**  
-
-![font-stack-example](https://cloud.githubusercontent.com/assets/9538528/6834864/d4d5925a-d304-11e4-8efb-0dfdd862b06f.png)
+![example-typeface-combinations](https://cloud.githubusercontent.com/assets/9538528/6945921/a0cf4678-d862-11e4-8bfe-6f911e123faf.png)
 
 ### Typographic Scale
 IBM Design Language recommends using modular type scales to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px, and establishing breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
