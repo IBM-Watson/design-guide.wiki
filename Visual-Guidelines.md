@@ -12,7 +12,7 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.* 
 
 ### Performance Considerations  
-When presenting large amounts of content, it is important to consider how multiple font downloads can effect the browser’s performance for your user. To ensure optimized performance for all users, IBM Watson recommends choosing no more than 4 combinations of weights and styles (light and light oblique being 2 separate combinations, for instance).  
+When presenting large amounts of content, it is important to consider how multiple font downloads can effect the browser’s performance for your user. To ensure optimized performance for all users, IBM Watson recommends choosing a combination of no more than 4 different weights and styles (light and light oblique being 2 different styles, for instance).
 
 ![example-typeface-combinations](https://cloud.githubusercontent.com/assets/9538528/6945921/a0cf4678-d862-11e4-8bfe-6f911e123faf.png)
 
