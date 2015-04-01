@@ -10,6 +10,8 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 ### Typographic Scale
 The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px, and establishing breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
 
+![visual-scale-mockup](https://cloud.githubusercontent.com/assets/9538528/6946315/f98a090e-d864-11e4-83b1-1b9a4c1a2438.gif)
+
 **Headings shouldn’t overwhelm content.**  
 Test headings and base text sizes in the browser to determine the appropriate headings and breakpoints for your user.
 
