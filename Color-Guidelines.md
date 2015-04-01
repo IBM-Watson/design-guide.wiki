@@ -17,15 +17,12 @@ Choose a primary color, a secondary color, and an accent color. Additional tints
 ### Applying A Color Palette
 Color is a powerful communication tool to determine hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. 
 
-**Visual example:**  
-1. Color Application: Light Palette
-
 ![wdl-color-hierarchy-light-02](https://cloud.githubusercontent.com/assets/9538528/6784726/6f37ee5e-d14f-11e4-83f0-ac124e2b3eda.png)  
-Primary: Blue 60, Secondary: Orange 50, Accent: Teal 40  
+**Light Palette**  
+Blue 60, Secondary: Orange 50, Accent: Teal 40  
 *Consider users who are sensitive to brightness and high contrast colors by using a neutral value as a background color instead of pure white.*
 
-
-2. Color Application: Dark Palette
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
-Primary: Blue 30, Secondary: Orange 30, Accent: Teal 30  
+**Light Palette**  
+Blue 30, Secondary: Orange 30, Accent: Teal 30  
 *Consider users who are sensitive to brightness and high contrast colors by using a grey value as a background color instead of pure black.*
