@@ -35,33 +35,29 @@ Android options: font-family: "Roboto";
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
 
 **Resources:**  
-1. .ASE File  
-2. [IBM Design Color Guide](http://www.ibm.com/design/language/framework/visual/color.shtml)
+1. [IBM Color Palette ASE file](/assets/visual/WatsonPalette.ase) 
 
 ## Colors for Watson
-The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed to support the Watson brand attributes,  reinforce Watson's personality (link to personality), and set the tone of your product. 
+The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed to support the Watson brand attributes, reinforce Watson's personality, and set the tone of your product.
 
-**Visual Examples:**  
-![brand-color-meaning](https://cloud.githubusercontent.com/assets/9538528/6848114/4e5d2aae-d399-11e4-8893-f8eba0af7d1d.png)
+![color-personality](https://cloud.githubusercontent.com/assets/9538528/6948026/b0050de0-d870-11e4-881c-dd1a8d50d0c0.png)
 
 ### Choosing A Color Palette
 Choose a primary color, a secondary color, and an accent color. Additional tints and shades of your palette can help to unify your design. These values can add variety to your palette without additional colors. Use the IBM Design Language is available for a wider variety of colors, values, and neutrals.
 
-**Visual example:**
-![watson-color-swatches](https://cloud.githubusercontent.com/assets/9538528/6848150/91b4607e-d399-11e4-92cb-57ca7ae6c143.png)  
+![color-swatches](https://cloud.githubusercontent.com/assets/9538528/6948081/04b6a61e-d871-11e4-9548-1e47f09698f7.png)
 
 ### Applying A Color Palette
 Color is a powerful communication tool to determine hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. 
 
-**Visual example:**  
-1. Color Application: Light Palette
-![light-palette-color-apllication](https://cloud.githubusercontent.com/assets/9538528/6848165/ab6f66b2-d399-11e4-9dda-87555ecf11d6.png) 
-Primary: Blue 60, Secondary: Orange 50, Accent: Teal 40  
+![wdl-color-hierarchy-light-02](https://cloud.githubusercontent.com/assets/9538528/6784726/6f37ee5e-d14f-11e4-83f0-ac124e2b3eda.png)  
+**Light Palette**  
+Blue 60, Secondary: Orange 50, Accent: Teal 40  
 *Consider users who are sensitive to brightness and high contrast colors by using a neutral value as a background color instead of pure white.*
 
-2. Color Application: Dark Palette
-![dark-palette-color-apllication](https://cloud.githubusercontent.com/assets/9538528/6848174/b5094242-d399-11e4-9d1f-5673c3a6b01a.png) 
-Primary: Blue 30, Secondary: Orange 30, Accent: Teal 30  
+![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
+**Dark Palette**  
+Blue 30, Secondary: Orange 30, Accent: Teal 30  
 *Consider users who are sensitive to brightness and high contrast colors by using a grey value as a background color instead of pure black.*
 
 ### Accessibility
