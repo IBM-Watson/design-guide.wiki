@@ -76,7 +76,7 @@ Guidance around a specific subject
 **Section**
   * Required
   * Total: Minimum 1
-  * Type: Reference to Section content type
+  * Type: long text (or, reference to external markdown file)
 
 ## Pattern
 
