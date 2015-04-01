@@ -12,9 +12,7 @@ The colors chosen for IBM Watson are flexible and distinguish Watson as a brand 
 ### Choosing A Color Palette
 Choose a primary color, a secondary color, and an accent color. Additional tints and shades of your palette can help to unify your design. These values can add variety to your palette without additional colors. Use the IBM Design Language is available for a wider variety of colors, values, and neutrals.
 
-**Visual example:** (Sass attributes are placeholders)
-
-![wdl-color-examples-v2-05](https://cloud.githubusercontent.com/assets/9538528/6787925/f7eaa1d8-d163-11e4-998f-f4819b8e208c.png)  
+![color-swatches](https://cloud.githubusercontent.com/assets/9538528/6948081/04b6a61e-d871-11e4-9548-1e47f09698f7.png)
 
 ### Applying A Color Palette
 Color is a powerful communication tool to determine hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. 
