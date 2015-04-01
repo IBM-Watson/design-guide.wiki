@@ -23,6 +23,6 @@ Blue 60, Secondary: Orange 50, Accent: Teal 40
 *Consider users who are sensitive to brightness and high contrast colors by using a neutral value as a background color instead of pure white.*
 
 ![wdl-color-hierarchy-dark-06](https://cloud.githubusercontent.com/assets/9538528/6784741/80cbae8a-d14f-11e4-9f19-ba88c568fea6.png)  
-**Light Palette**  
+**Dark Palette**  
 Blue 30, Secondary: Orange 30, Accent: Teal 30  
 *Consider users who are sensitive to brightness and high contrast colors by using a grey value as a background color instead of pure black.*
