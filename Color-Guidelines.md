@@ -5,7 +5,7 @@ Color is a crucial component of our visual vernacular, helping to unify the look
 1. [IBM Color Palette ASE file](/assets/visual/WatsonPalette.ase) 
 
 ## Colors for Watson
-The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed to support the Watson brand attributes, reinforce Watson's personality, and set the tone of your product.
+The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed using color psychology to support the Watson brand attributes, reinforce Watson's personality, and set the tone of your product.
 
 ![color-personality](https://cloud.githubusercontent.com/assets/9538528/6948026/b0050de0-d870-11e4-881c-dd1a8d50d0c0.png)
 
