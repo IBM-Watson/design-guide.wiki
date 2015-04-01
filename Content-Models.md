@@ -10,10 +10,12 @@ Ideals central to understanding Watson
   * Required
   * Total: 1
   * Type: short text
+
 **Description**
   * Required
   * Total: 1
   * Type: long text
+
 **Example**
   * Optional
   * Total: 1
@@ -29,14 +31,17 @@ Actionable conventions for designing for Watson
   * Required
   * Total: 1
   * Type: short text
+
 **Description**
   * Required
   * Total: 1
   * Type: long text
+
 **Insights**
   * Required
   * Total: Minimum 1
   * Type: long text
+
 **Example**
   * Optional
   * Total: 1
@@ -52,14 +57,17 @@ Guidance around a specific subject
   * Required
   * Total: 1
   * Type: short text
+
 **Description**
   * Required
   * Total: 1
   * Type: long text (or, reference to external markdown file)
+
 **Short Description**
   * Required
   * Total: 1
   * Type: short text (or, reference to external markdown file)
+
 **Section**
   * Required
   * Total: Minimum 1
@@ -75,14 +83,17 @@ A reusable, customizable interface pieces to be used in creating Watson experien
   * Required
   * Total: 1
   * Type: short text
+
 **Short Description**
   * Required
   * Total: 1
   * Type: long text
+
 **Long Description**
   * Required
   * Total: 1
   * Type: long text (`README.md` file)
+
 **Application Methods**
   * Required
   * Total: Minimum 1
@@ -95,10 +106,12 @@ A reusable, customizable interface pieces to be used in creating Watson experien
       * Required
       * Total: 1
       * type: short text
+
 **Source Code**
   * Required
   * Total: 1
   * Type: code (`{{pattern}}.html`)
+
 **Variables**
   * Optional
   * Total: Multiple
