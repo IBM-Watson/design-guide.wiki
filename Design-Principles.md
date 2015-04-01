@@ -36,7 +36,8 @@ Designers remember them.
 _Give first-time users a set of "cognitive training wheels" and continue to provide unobtrusive support as needed._  
 
 - Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
-- Educate the user throughout the experience without interrupting his or her workflow. Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
+- Educate the user throughout the experience without interrupting his or her workflow.
+- Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
 - Reinforce cognitive behaviors with intelligent defaults and positive feedback in order to gradually adjust the user’s habits.
 
 
@@ -45,7 +46,8 @@ _Give first-time users a set of "cognitive training wheels" and continue to prov
 _Make it a smooth ride for a user by informing the user's interactions as they use Watson to discover valuable insights and perform desired tasks._  
 
 - Present insights as quickly as possible, with an indication of accuracy or obscurity.
-- Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes. Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
+- Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
+- Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
 - Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming. This technique, known as progressive disclosure, improves usability by displaying only the relevant information needed to complete a given task.
 
 
