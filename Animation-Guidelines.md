@@ -16,7 +16,6 @@ The best practices of animation are directly correlated to the [IBM Design Langu
 * **Reduction** - Animation should be reduced to movements that are vital for the user.
 * **Correlation** - Animation provides parallel information to users, if items relate they should feel that way through animation.
 
-
 ## Metaphor
 
 The metaphor for animation comes from the IBM Design Language metaphor of elegant machine motion. Which consists of very quick movements with strong easing at the beginning and/or end of the animation with subtle offsets.
@@ -25,12 +24,13 @@ The metaphor for animation comes from the IBM Design Language metaphor of elegan
 
 The principles below are the foundation of IBM Design's animation system for software products. These principles shape the way animations are designed.
 
-
+*Insert Animation*
 #### Efficient
 * Moves with maximum precision and productivity
 * *It moves to the point and quickly.*
 * *Technical: Properties and Time*
 
+*Insert Animation*
 #### Graceful
 * Moves with elegant rhyme and rhythm
 * *Delays are constant across similar content.*
@@ -40,16 +40,19 @@ The principles below are the foundation of IBM Design's animation system for sof
 
 The foundations of motion are concepts that drive the creation of interface animation.
 
+*Insert Animation*
 #### Timing
 
 Use the appropriate speed when elements move, appear, or disappear. Movement that is too fast causes confusion, and movement that is too slow causes irritation people. Timing is crucial to convey the intent of the interface to users.
 
+*Insert Animation*
 #### Easing
 
 Movement never stops and starts all at once. Everything has a natural acceleration and deceleration, also known as “slow in” and “slow out.” Even machine movements obey this rule. Using it will make movements feel natural and fluid, but ignoring it will make your interfaces feel cold and mechanical. For example, mobile apps often use easing when scrolling through lists to make it appear as though the scroll movement is governed by inertia.
 
 *See Animation Guidelines Documentation for the use of proper easing curves.*
 
+*Insert Animation*
 #### Hierarchy
 
 A motion hierarchy helps to create a path, or motion layout, of the information on the screen, allowing the eye to focus on what’s important. The emphasis of motion should reflect the interactive intentions of the screen. Big, swift movements are more noticeable than small, slow movements. Don’t emphasize elements that are unimportant to the user. Motion should always support an interaction and never supersede it.
@@ -74,7 +77,11 @@ Motion building blocks are the properties that can be used to animate. These pro
 
 The common movements are animations seen frequently within software products. The following examples show how the metaphor, principles, foundations and building blocks can be used to create IBM Design motion.
 
-*Insert Animated Examples*
+*Insert Animated Examples - showing how building blocks are used within examples*
+
+## Real World Examples
+
+*Insert Animation being use in IBM applications*
 
 ## How to Prototype Animation
 To implement animation within the design process, here are some methods that can be used at different stages of the process.
