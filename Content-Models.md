@@ -52,7 +52,7 @@ Actionable conventions for designing for Watson
   * Total: 1
   * Type: link to image/video
 
- ## Guideline
+## Guideline
 
 Guidance around a specific subject
 
