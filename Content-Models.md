@@ -68,10 +68,10 @@ Guidance around a specific subject
   * Total: 1
   * Type: long text (or, reference to external markdown file)
 
-**Short Description**
+**Callout Text**
   * Required
   * Total: 1
-  * Type: short text (or, reference to external markdown file)
+  * Type: short text
 
 **Section**
   * Required
