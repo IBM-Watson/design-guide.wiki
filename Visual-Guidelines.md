@@ -26,10 +26,15 @@ When the browser gets wider than 500px, Headings adopt the Golden Ratio type sca
 **Resources:**
 [IBM Design for typographic scale](http://www.ibm.com/design/language/framework/visual/typography.shtml)
 ### Cross-Platform Fontstack Options
-Desktop or Browser: font-family: "Helvetica Neue for IBM", Helvetica, Arial, sans-serif;  
-Apple Watch: font-family: “San Francisco”; (add this? @una)  
-iOS: font-family: "Helvetica Neue";  
-Android options: font-family: "Roboto";
+**Desktop or Browser:** font-family: "Helvetica Neue for IBM", Helvetica, Arial, Roboto, sans-serif;  
+
+**Monospace:** font-family: 'Source Code Pro', Lucida Console, Andale Mono, monospace;
+
+**Apple Watch:** font-family: “San Francisco”;
+
+**iOS:** font-family: "Helvetica Neue";  
+
+**Android options:** font-family: "Roboto";
 
 ## Color
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
