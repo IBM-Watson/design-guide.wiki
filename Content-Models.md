@@ -37,6 +37,11 @@ Actionable conventions for designing for Watson
   * Total: 1
   * Type: long text
 
+**Callout Text**
+  * Required
+  * Total: 1
+  * Type: short text
+
 **Insights**
   * Required
   * Total: Minimum 1
