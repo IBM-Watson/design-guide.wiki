@@ -2,7 +2,7 @@
 Color is a crucial component of our visual vernacular, helping to unify the look and feel of all communications. The IBM Design core color system comprises a wide spectrum of colors; IBM Watson relies on a defined subset of those colors to establish its unique presence while respecting the broader IBM Design guidelines.
 
 **Resources:**  
-1. [IBM Color Palette ASE file](/language/assets/visual/WatsonPalette.ase) 
+1. [IBM Color Palette ASE file](https://releaseblueprints.ibm.com/download/attachments/55774213/WatsonPalette.ase?version=1&modificationDate=1427146869450) 
 
 ## Colors for Watson
 The colors chosen for IBM Watson are flexible and distinguish Watson as a brand across all user experiences. The colors chosen for IBM Watson were developed using color psychology to support the Watson brand attributes, reinforce Watson's personality, and set the tone of your product.
