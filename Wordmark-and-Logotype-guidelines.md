@@ -18,10 +18,11 @@ Never distort or reconfigure the logotype. Do not attempt to create the logotype
 ![screen shot 2015-04-03 at 10 55 38 am](https://cloud.githubusercontent.com/assets/9538528/6984599/2a95696c-d9f0-11e4-9e04-cfeb170ce3f7.png)
 
 **Color**
-The wordmark and logotype for IBM Watson should only appear in the approved color combinations. Any one of the [three primary colors](http://pages.design.ibm.com/rlhammon/watson-color-palettes/master/axure%20wireframes/guidelines.html) for IBM Watson maybe be used in combination with Grey 100 or Neutral 1 for light or dark backgrounds, respectively.
+The wordmark and logotype for IBM Watson should only appear in the approved color combinations. Any one of the [three primary colors](http://pages.design.ibm.com/rlhammon/watson-color-palettes/master/axure%20wireframes/guidelines.html) for IBM Watson maybe be used in combination with Grey 90 or Neutral 1 for use on light or dark backgrounds, respectively.
 
 ### Logo versus Avatar
-The logo for IBM Watson serves as the visual representation of the brand; it should be used as a static element as it pertains to products. The [IBM Watson avatar](http://pages.design.ibm.com/rlhammon/watson-color-palettes/master/axure%20wireframes/guidelines.html) is recommended in situations where interaction is needed to enhance a user's experience.
+The logo for IBM Watson serves as the visual representation of the brand; it should be used as a static element as it pertains to products.
+The [IBM Watson avatar](http://pages.design.ibm.com/rlhammon/watson-color-palettes/master/axure%20wireframes/guidelines.html) is recommended in situations when Watson is interacting with, aiding, or responding to a user.
 
 **Visual example**
 Avatar SVG and rendered animated avatar
