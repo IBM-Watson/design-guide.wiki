@@ -1,4 +1,4 @@
-**Anticipation** - 
+**Anticipation** - prior action to an animation - moves opposite to direction of the animation
 
 **Refresh rate** - the speed in which an image refreshes on a screen
 
@@ -20,11 +20,13 @@
 
 **Offset** - that amount of time or distance in which an animation is out of line.
 
-**Ease in/ease out** - 
+**Ease in** - motion starts slow and then gain momentum
 
-**Decay curve** - 
+**Ease out** - motion starts fast and then loses momentum
 
-**Oscillation** - 
+**Decay curve** - the rate of losing momentum over time
+
+**Oscillation** - backward and forward movement - like a pendulum
 
 **Rotation** - the action of rotating around an axis.
 
@@ -36,32 +38,30 @@
 
 **Linear spacing** - identical object spacing between frames.
 
-**Curves** -
+**Bezier Curves** - a line that defines the acceleration pattern on a graph. Bezier Curves are often translated to keywords like: ease-in, ease-out, and ease-in-out. They are also referred to as “Motion Curves” or “Curves”
 
-**Bezier handles (in relation to animation)** -
+**Bezier handles** - handles that define the shape of the bezier curve
 
-**Tangent** -
+**Tangent** - opposite movement to the primary animation  
 
-**Effect** -
+**Effect** - a change that is the result of an animation
 
-**Transition** -
+**Transition** - The period of changing from one state to another
 
-**Element** -
+**Element** - a part of an item.
 
-**Object** -
+**Object** - the item that is being animated
 
-**Property** -
+**Property** - an attribute that styles an item
 
-**Feel** -
+**Feel** - experience or sensation that relates to animation.
 
 **Variable ease** -
 
-**Easy ease** -
+**Easy ease** - a term commonly used in After Effects that represents a standard calculated ease
 
-**Scale** -
+**Scale** - the relative size of an item.
 
-**Orientation** -
+**Orientation** -  relative position of an item
 
-**Squash** -
-
-**Stretch** - 
+**Squash & Stretch** - technique in which an item is distorted relative to the movement in order to give items more exaggerated movement.
