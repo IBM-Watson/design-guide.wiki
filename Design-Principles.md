@@ -24,10 +24,10 @@ Designers remember them.
 2. Easy-to-Use Complexity (option A) | Worth-it-to-Learn Complexity (option B)
 3. "You" Experiences
 
-Less Memorable (But Descriptive) Taglines
-1. Make it simple for users to start, without getting in their way.
-2. Explain what Watson is doing when it helps the user.
-3. Offer up control when the user wants it.
+Less Memorable (But Descriptive) Taglines  
+1. Make it simple for users to start, without getting in their way.  
+2. Explain what Watson is doing when it helps the user.  
+3. Offer up control when the user wants it.  
 
 ---
 
