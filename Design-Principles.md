@@ -56,7 +56,7 @@ _Make it a smooth ride for a user by informing the user's interactions as they u
 _Let the user choose to take the "highways or byways" by offering control when a user wants it. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
 
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos if the user wants to try something else.
-- Support users with visual design and copy that indicate collaboration or a conversation. Demonstrate that users learn from Watson, and at the same time, Watson learns from them.
+- Support users with copy and visual design that indicate collaboration or a conversation. Demonstrate that users learn from Watson, and at the same time, Watson learns from them.
 - Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
 
 ---
