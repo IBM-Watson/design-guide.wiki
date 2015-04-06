@@ -14,11 +14,6 @@ Designers remember them.
 2. Sophisticated technology, ready for a novice driver.  
 3. Let the user choose to take the highways or byways.
 
-### Less Memorable (But Descriptive) Taglines
-1. Make it simple for users to start, without getting in their way.
-2. Explain what Watson is doing when it helps the user.
-3. Offer up control when the user wants it.
-
 ### Short Headings (verb-oriented)
 1. Introduce Cognitive  
 2. Inform Interactions  
@@ -28,6 +23,11 @@ Designers remember them.
 1. Cognitive Onboarding
 2. Easy-to-Use Complexity (option A) | Worth-it-to-Learn Complexity (option B)
 3. "You" Experiences
+
+Less Memorable (But Descriptive) Taglines
+1. Make it simple for users to start, without getting in their way.
+2. Explain what Watson is doing when it helps the user.
+3. Offer up control when the user wants it.
 
 ---
 
