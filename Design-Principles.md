@@ -38,7 +38,7 @@ _Give first-time users a set of "cognitive training wheels" and continue to prov
 - Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
 - Educate the user throughout the experience without interrupting his or her workflow.
 - Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
-- Reinforce cognitive behaviors with intelligent defaults and positive feedback in order to gradually adjust the user’s habits.
+- Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
 
 
 #### Principle 2 (new)
