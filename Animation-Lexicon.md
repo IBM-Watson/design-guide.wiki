@@ -56,7 +56,7 @@
 
 **Feel** - experience or sensation that relates to animation.
 
-**Variable ease** -
+**Variable ease** - an ease that is not consistent over time.
 
 **Easy ease** - a term commonly used in After Effects that represents a standard calculated ease
 
