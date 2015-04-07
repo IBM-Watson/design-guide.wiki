@@ -7,12 +7,12 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 *We are currently in the process of inquiring about full usage rights and licensing for Helvetica Neue for IBM. During this time, we're unable to provide downloadable font assets. Please defer to the Cross-Platform Fontstack Options below for comparable fontstacks.* 
 
 ### Performance Considerations  
-When presenting large amounts of content, it is important to consider how multiple font downloads can effect the browser’s performance for your user. To ensure optimized performance for all users, IBM Watson recommends choosing a combination of no more than 4 different weights and styles (light and light oblique being 2 different styles, for instance).
+When presenting large amounts of content, it is important to consider how multiple font downloads can affect the browser’s performance for the user. To ensure optimized performance for all users, IBM Watson recommends choosing a combination of no more than 4 different weights and styles (light and light oblique being 2 different styles, for instance).
 
 ![screen shot 2015-04-07 at 3 40 58 pm](https://cloud.githubusercontent.com/assets/9538528/7033032/ab52d608-dd3c-11e4-9804-aba4c949f9f1.png)
 
 ### Typographic Scale
-The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px, and establishing breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
+The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px and the establishment of breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
 
 ![visual-scale-mockup](https://cloud.githubusercontent.com/assets/9538528/6946315/f98a090e-d864-11e4-83b1-1b9a4c1a2438.gif)
 
