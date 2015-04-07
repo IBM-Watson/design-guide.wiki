@@ -12,7 +12,7 @@ Choose a primary color, a secondary color, and an accent color. Additional tints
 ### Choosing A Color Palette
 Choose a primary color, a secondary color, and an accent color. Additional tints and shades of the chosen palette can help to unify the design. These values can add variety to a palette without additional colors. Use the IBM Design Language for a wider variety of colors, values, and neutrals.
 
-![color-swatches](https://cloud.githubusercontent.com/assets/9538528/6948081/04b6a61e-d871-11e4-9548-1e47f09698f7.png)
+![screen shot 2015-04-07 at 3 09 30 pm](https://cloud.githubusercontent.com/assets/9538528/7032400/28bb9346-dd38-11e4-9188-a6ec54ee7dd8.png)
 
 ### Applying A Color Palette
 Color is a powerful communication tool to indicate hierarchy on a page. Use ample white space and neutrals to create balance and to direct users' attention. 
