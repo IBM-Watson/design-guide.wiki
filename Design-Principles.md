@@ -95,3 +95,28 @@ _Enable the user to maintain control when it's wanted. Watson experiences should
 2. Explain what Watson is doing when it helps the user.  
 3. Offer up control when the user wants it.  
 [6 Universal Experiences]:http://www.ibm.com/design/language/framework/experience.shtml
+
+---
+
+#### Synthesis from User Testing
+**VISUALS**
+* work on legibility & consistency (e.g. color, device size, where text is displayed)
+* level of abstraction is good
+* make sure to clearly call out/emphasize the key part of the visual example
+* good job on making visuals feel relatable to multiple products
+* good job on showing copy in the context of a UI
+
+**MEMORABILITY**
+* mediocre
+* it might help to make each principle feel more like a unit
+* there's a lot to look at – play with hierarchy
+
+**COPY**
+* short headings are the clear winner
+* work on hierarchy
+* don't use italics on the sub-heading
+* some typos and minor wording tweaks
+
+**OTHER IDEAS (for later)**
+* show examples of the principles in actual products
+* interactivity could help make the principles clearer
