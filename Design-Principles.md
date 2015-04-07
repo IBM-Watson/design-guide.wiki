@@ -31,7 +31,8 @@ Short description: Let the user choose control when it is wanted.
 
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 - Support users with copy and visual design that indicate collaboration or a conversation.
-- Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
+- Provide manual personalization options that are performed by the user, such as feedback mechanisms for users to "teach" Watson.
+- Provide automatic personalization options that are performed by Watson, such as gathering user information and preferences to apply to the experience.
 
 ---
 
