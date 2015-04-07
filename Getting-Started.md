@@ -10,4 +10,3 @@ This Watson Design Guide provides guidelines and assets for designing and buildi
 
 [IBM Watson landing page]:http://www.ibm.com/smarterplanet/us/en/ibmwatson/index.html
 [IBM Design Language]:http://www.ibm.com/design/language/
-* Think about the use of we/our
