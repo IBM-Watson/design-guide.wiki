@@ -8,6 +8,7 @@ Designers remember them.
 #### Principle 1 (new)  
 **Introduce Cognitive**  
 _Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed._  
+Short description: Provide "cognitive training wheels" and unobtrusive support.
 
 - Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
 - Educate the user throughout the experience without interrupting his or her workflow. For example, an "empty state" can unobtrusively remind a user that they still need to complete an action to see results.
@@ -18,6 +19,7 @@ _Give first-time users a set of "cognitive training wheels," then continue to pr
 #### Principle 2 (new)
 **Inform Interactions**  
 _Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks._  
+Short description: Reduce complexity by informing the user's interactions with Watson.
 
 - Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 - Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
@@ -27,7 +29,8 @@ _Reduce the complexity and mystery of using Watson, by informing the user's inte
 
 #### Principle 3 (new)
 **Offer Control**  
-_Let the user choose choose more help or less help by offering control when a user wants it. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
+_Let the user choose choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
+Short description: Let the user choose control when it is wanted.
 
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 - Support users with copy and visual design that indicate collaboration or a conversation.
