@@ -17,7 +17,7 @@ _Give first-time users a set of "cognitive training wheels," then continue to pr
 
 #### Principle 2 (new)
 **Inform Interactions**  
-_Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to perform desired tasks._  
+_Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks._  
 
 - Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 - Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
