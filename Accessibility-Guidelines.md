@@ -1,6 +1,6 @@
 ### Accessibility
 
-When choosing colors and contrast ratios for typography it is important to adhere to the [IBM Design Language](http://www.ibm.com/design/language/framework.shtml) recommendations for accessibility, as we must meet WCAG 2.0 AA requirements. High color contrast helps users who are partially or completely color blind see differences between certain colors. It creates a strong visual hierarchy and improved usability for everyone. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
+When choosing colors and contrast ratios for typography it is important to adhere to the [IBM Design Language](http://www.ibm.com/design/language/framework.shtml) recommendations for accessibility, as we must meet [WCAG 2.0 AA requirements](http://www.w3.org/TR/WCAG20/). High color contrast helps users who are partially or completely color blind see differences between certain colors. It creates a strong visual hierarchy and improved usability for everyone. Never rely on color as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.  
 
 ![visual-accessibility](https://cloud.githubusercontent.com/assets/9538528/6948616/8f88b8b0-d874-11e4-8f40-f54cc582213f.png)  
 **Distinguishing visual elements**
