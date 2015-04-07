@@ -1,13 +1,6 @@
-#### Goals for the Design Principles
-They are explicitly related to Watson.  
-Designers use them.  
-Designers remember them.  
-
----
 # Design Principles
 Watson design principles are actionable guidelines that inform the design and development of cognitive software products, in order to provide consistently excellent experiences for users. They are meant to be applied in conjunction with the IBM Design Language best practices and principles. These design principles are explicitly related to Watson, but some principles may not apply to every use case.  
 
-#### Principle 1 (new)  
 **Introduce Cognitive**  
 _Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed._  
 Short description: Provide "cognitive training wheels" and unobtrusive support.
@@ -18,7 +11,6 @@ Short description: Provide "cognitive training wheels" and unobtrusive support.
 - Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
 
 
-#### Principle 2 (new)
 **Inform Interactions**  
 _Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks._  
 Short description: Reduce complexity by informing the user's interactions with Watson.
@@ -29,7 +21,6 @@ Short description: Reduce complexity by informing the user's interactions with W
 - Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming. This technique, known as progressive disclosure, improves usability by displaying only the relevant information needed to complete a given task.
 
 
-#### Principle 3 (new)
 **Offer Control**  
 _Let the user choose choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
 Short description: Let the user choose control when it is wanted.
@@ -37,6 +28,13 @@ Short description: Let the user choose control when it is wanted.
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 - Support users with copy and visual design that indicate collaboration or a conversation.
 - Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
+
+---
+
+#### Goals for the Design Principles
+They are explicitly related to Watson.  
+Designers use them.  
+Designers remember them.  
 
 ---
 
