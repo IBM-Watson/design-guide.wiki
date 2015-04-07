@@ -9,7 +9,7 @@ As a rule and wherever possible, use Helvetica Neue. It is the font of science a
 ### Performance Considerations  
 When presenting large amounts of content, it is important to consider how multiple font downloads can effect the browser’s performance for your user. To ensure optimized performance for all users, IBM Watson recommends choosing a combination of no more than 4 different weights and styles (light and light oblique being 2 different styles, for instance).
 
-![example-typeface-combinations](https://cloud.githubusercontent.com/assets/9538528/6945921/a0cf4678-d862-11e4-8bfe-6f911e123faf.png)
+![screen shot 2015-04-07 at 3 40 58 pm](https://cloud.githubusercontent.com/assets/9538528/7033032/ab52d608-dd3c-11e4-9804-aba4c949f9f1.png)
 
 ### Typographic Scale
 The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px, and establishing breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
