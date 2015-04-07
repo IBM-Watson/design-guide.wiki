@@ -6,4 +6,4 @@ Motion design enhances communication throughout the design process, from the rap
 
 ## Animation Library
 
-The animations within this library are a collection of entrance and exit animations for page transitions that can be utilized within our interfaces. The library was built using CSS @keyframe animations and can be implemented by using a Sass Mixin. To view more about how to use this library, take a look here, and please feel free to contribute additional animations.
+The animations within this library are a collection of entrance and exit animations for page transitions that can be utilized within our interfaces. The library was built using CSS keyframe animations and can be implemented by using a Sass Mixin. To view more about how to use this library, take a look here, and please feel free to contribute additional animations.
