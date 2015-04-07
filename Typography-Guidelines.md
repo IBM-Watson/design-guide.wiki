@@ -20,7 +20,7 @@ The IBM Design Language recommends using [modular type scales](http://www.ibm.co
 Test headings and base text sizes in the browser to determine the appropriate headings and breakpoints for your user.
 
 **Major Third with a breakpoint at 500px**  
-When the browser gets wider than 500px, Headings adopt the Golden Ratio type scale to increse legibility for your user at larger screen sizes.
+When the browser gets wider than 500px, headings adopt the Golden Ratio type scale to increase legibility for the user at larger screen sizes.
 
 **Resources:**
 [IBM Design for typographic scale](http://www.ibm.com/design/language/framework/visual/typography.shtml)
