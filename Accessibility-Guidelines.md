@@ -9,6 +9,7 @@ Help users to easily distinguish links and form elements by using combinations o
 **Resources:**  
 1. [Color Contrast Analyzer](http://www.paciellogroup.com/resources/contrastanalyser/)  
 2. [Contrast Ratio Analyzer](http://leaverou.github.io/contrast-ratio/)
+3. [WCAG 2.0 AA requirements](http://www.w3.org/TR/WCAG20/)
 
 #### Animation
 
