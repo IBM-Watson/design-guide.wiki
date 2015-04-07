@@ -12,7 +12,10 @@ When presenting large amounts of content, it is important to consider how multip
 ![screen shot 2015-04-07 at 3 40 58 pm](https://cloud.githubusercontent.com/assets/9538528/7033032/ab52d608-dd3c-11e4-9804-aba4c949f9f1.png)
 
 ### Typographic Scale
-The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. IBM Watson recommends the Major Third ratio for screen sizes under 500px and the establishment of breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
+The IBM Design Language recommends using [modular type scales](http://www.ibm.com/design/language/framework/visual/typography.shtml#basics) to create harmonious proportions and structure, as scale creates consistency in sizing across elements. A visual type scale turns a typographic balancing act into a set ratio. 
+
+### Major Third Type Scale
+IBM Watson recommends the Major Third ratio for screen sizes under 500px and the establishment of breakpoints for higher contrast on larger screens. This ratio is ideal for creating visual hierarchy on small screens without being too jarring.
 
 ![visual-scale-mockup](https://cloud.githubusercontent.com/assets/9538528/6946315/f98a090e-d864-11e4-83b1-1b9a4c1a2438.gif)
 
