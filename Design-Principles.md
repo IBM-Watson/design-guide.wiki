@@ -4,6 +4,8 @@ Designers use them.
 Designers remember them.  
 
 ---
+# Design Principles
+Watson design principles are actionable guidelines that inform the design and development of our software products, in order to provide a consistently excellent experience for users. They are meant to be applied in conjunction with the IBM Design Language best practices and principles. These design principles are explicitly related to Watson, but some principles may not apply to every use case.  
 
 #### Principle 1 (new)  
 **Introduce Cognitive**  
