@@ -4,59 +4,33 @@ Designers use them.
 Designers remember them.  
 
 ---
-### Headings based on the "[6 Universal Experiences]"
-1. Get Started
-2. Everyday Use
-3. Get Support (option A) | Adaptive Control (option B)
-
-### Mildly Cheesy (But Memorable!) Transportation-Themed Taglines
-1. Give the user a set of cognitive training wheels.  
-2. Sophisticated technology, ready for a novice driver.  
-3. Let the user choose to take the highways or byways.
-
-### Short Headings (verb-oriented)
-1. Introduce Cognitive  
-2. Inform Interactions  
-3. Offer Control (option A) | Personalize Experiences (option B)
-
-Short Headings (noun-oriented)  
-1. Cognitive Onboarding  
-2. Easy-to-Use Complexity (option A) | Worth-it-to-Learn Complexity (option B)  
-3. "You" Experiences
-
-Less Memorable (But Descriptive) Taglines  
-1. Make it simple for users to start, without getting in their way.  
-2. Explain what Watson is doing when it helps the user.  
-3. Offer up control when the user wants it.  
-
----
 
 #### Principle 1 (new)  
 **Introduce Cognitive**  
-_Give first-time users a set of "cognitive training wheels" and continue to provide unobtrusive support as needed._  
+_Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed._  
 
 - Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
-- Educate the user throughout the experience without interrupting his or her workflow.
+- Educate the user throughout the experience without interrupting his or her workflow. For example, an "empty state" can unobtrusively remind a user that they still need to complete an action to see results.
 - Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
 - Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
 
 
 #### Principle 2 (new)
 **Inform Interactions**  
-_Make it a smooth ride for a user by informing the user's interactions as they use Watson to discover valuable insights and perform desired tasks._  
+_Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to perform desired tasks._  
 
-- Present insights as quickly as possible, with an indication of accuracy or obscurity.
 - Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 - Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
+- Present insights early on, with an indication of accuracy or obscurity.
 - Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming. This technique, known as progressive disclosure, improves usability by displaying only the relevant information needed to complete a given task.
 
 
 #### Principle 3 (new)
 **Offer Control**  
-_Let the user choose to take the "highways or byways" by offering control when a user wants it. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
+_Let the user choose choose more help or less help by offering control when a user wants it. Watson experiences should naturally adapt to amplify the user's abilities and expertise._  
 
-- Denote a clear best path through the experience, while accommodating alternatives and seamless undos if the user wants to try something else.
-- Support users with copy and visual design that indicate collaboration or a conversation. Demonstrate that users learn from Watson, and at the same time, Watson learns from them.
+- Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
+- Support users with copy and visual design that indicate collaboration or a conversation.
 - Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
 
 ---
@@ -87,4 +61,29 @@ _Enable the user to maintain control when it's wanted. Watson experiences should
 - Support users with visual design and copy that indicate collaboration or a conversation. Demonstrate that users learn from Watson, and at the same time, Watson learns from them.
 - Provide personalization options that are both manual (performed by the user) and automatic (performed by Watson). Gather user information and preferences to apply to the experience, as well as enabling a cycle of continuous feedback between Watson and the user.
 
+---
+### Headings based on the "[6 Universal Experiences]"
+1. Get Started
+2. Everyday Use
+3. Get Support (option A) | Adaptive Control (option B)
+
+### Mildly Cheesy (But Memorable!) Transportation-Themed Taglines
+1. Give the user a set of cognitive training wheels.  
+2. Sophisticated technology, ready for a novice driver.  
+3. Let the user choose to take the highways or byways.
+
+### Short Headings (verb-oriented)
+1. Introduce Cognitive  
+2. Inform Interactions  
+3. Offer Control (option A) | Personalize Experiences (option B)
+
+### Short Headings (noun-oriented)  
+1. Cognitive Onboarding  
+2. Easy-to-Use Complexity (option A) | Worth-it-to-Learn Complexity (option B)  
+3. "You" Experiences
+
+### Less Memorable (But Descriptive) Taglines  
+1. Make it simple for users to start, without getting in their way.  
+2. Explain what Watson is doing when it helps the user.  
+3. Offer up control when the user wants it.  
 [6 Universal Experiences]:http://www.ibm.com/design/language/framework/experience.shtml
