@@ -5,7 +5,7 @@ Watson design principles are actionable guidelines that inform the design and de
 #### 1. Introduce Cognitive  
 **Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed.**   
 
-Short description: Provide "cognitive training wheels" and unobtrusive support.
+Callout: This relies on the principle of Introducing Cognitive.
 
 - Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
 - Educate the user throughout the experience without interrupting his or her workflow.
@@ -16,7 +16,7 @@ Short description: Provide "cognitive training wheels" and unobtrusive support.
 #### 2. Inform Interactions 
 **Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks.**  
 
-Short description: Reduce complexity by informing the user's interactions with Watson.
+Callout: This relies on the principle of Informing Interactions.
 
 - Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 - Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
@@ -27,7 +27,7 @@ Short description: Reduce complexity by informing the user's interactions with W
 #### 3. Offer Control  
 **Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.**  
 
-Short description: Let the user choose control when it is wanted.
+Callout: This relies on the principle of Offering Control.
 
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 - Support users with copy and visual design that indicate collaboration or a conversation.
