@@ -19,7 +19,7 @@ _1. “Remember that Chef Watson eats data, not real food. Use your own judgment
 ![p1-02](https://cloud.githubusercontent.com/assets/9341504/7052401/ff70f474-ddf3-11e4-8620-4abe5346e3ca.png)
 Educate the user throughout the experience without interrupting his or her workflow.  
 
-Example: Use empty states as unobtrusive reminders  
+Example: Empty states  
 _1. “You still need to complete an action to see results.”_
 
 ---
@@ -42,7 +42,7 @@ _2. Choose a different variable to plot_
 ---
 
 ### Inform Interactions 
-#### Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
+#### Reduce the complexity of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
 
 ---
 
@@ -74,8 +74,8 @@ _2. “See other hypotheses”_
 ![p2-08](https://cloud.githubusercontent.com/assets/9341504/7052404/ff7e725c-ddf3-11e4-9ad6-4322800a00d9.png)
 Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming.
 
-Example: Progressive disclosure
-_1. “Show / Hide additional explanation”_
+Example: Progressive disclosure  
+_1. “Show / Hide additional explanation”_  
 _2. Additional explanation_
 
 ---
