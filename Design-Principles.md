@@ -17,7 +17,7 @@ _1. “Remember that Chef Watson eats data, not real food. Use your own judgment
 ---
 
 ![p1-02](https://cloud.githubusercontent.com/assets/9341504/7052401/ff70f474-ddf3-11e4-8620-4abe5346e3ca.png)
-Educate the user throughout the experience without interrupting his or her workflow.  
+Educate the user throughout the experience without interrupting their workflow.  
 
 Example: Empty states  
 _1. “You still need to complete an action to see results.”_
@@ -42,7 +42,7 @@ _2. Choose a different variable to plot_
 ---
 
 ### Inform Interactions 
-#### Reduce the complexity of using Watson by informing the user's interactions as he or she collaborates with Watson to accomplish desired tasks. 
+#### Reduce the complexity of using Watson by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
 
 ---
 
@@ -85,10 +85,39 @@ _2. Additional explanation_
 
 ---  
 
-- Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
-- Support users with copy and visual design that indicate collaboration or a conversation.
-- Provide manual personalization options that are performed by the user, such as feedback mechanisms for users to "teach" Watson.
-- Provide automatic personalization options that are performed by Watson, such as gathering user information and preferences to apply to the experience.
+![p3-09](https://cloud.githubusercontent.com/assets/9341504/7052408/ff80d2d6-ddf3-11e4-845b-be76b569bfb4.png)
+Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
+
+Example: Show a clear best path, with alternatives  
+_1. Primary action_  
+_2. Secondary action_  
+_3. Alternative actions_
+
+---
+
+![p3-10](https://cloud.githubusercontent.com/assets/9341504/7052405/ff7ed53a-ddf3-11e4-9545-1c028ccbf3c3.png)
+Support users with copy and visual design that indicate collaboration or a conversation.
+
+Example: Use copy and visual design to show collaboration  
+_1. “You want to accomplish ___________”_  
+_2. “Watson can do these actions to help you get there.” _  
+_3. Next steps for the user to choose from_
+
+---
+
+![p3-11](https://cloud.githubusercontent.com/assets/9341504/7052409/ff8da204-ddf3-11e4-9c7b-3d5ded89f3dd.png)
+Provide manual personalization options that are performed by the user, such as feedback mechanisms for users to "teach" Watson.
+
+Example: Provide feedback mechanisms  
+_1. “Teach Watson which filters are important to you”_
+
+---
+
+![p3-12](https://cloud.githubusercontent.com/assets/9341504/7052410/ff8e18ec-ddf3-11e4-8fb2-31edfe073ea0.png)
+Provide automatic personalization options that are performed by Watson, such as gathering user information and preferences to apply to the experience.
+
+Example: Automatic, personalized recommendations  
+_1. Recommendations based on saved queries_
 
 ---
 
