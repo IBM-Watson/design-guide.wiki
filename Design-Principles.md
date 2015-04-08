@@ -40,17 +40,50 @@ _1. Based on the input data, this is a graph comparing REVENUE and TIME._
 _2. Choose a different variable to plot_
 
 ---
+
 ### Inform Interactions 
 #### Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
 
-- Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
-- Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
-- Present insights early on, with an indication of accuracy or obscurity.
-- Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming. This technique, known as progressive disclosure, improves usability by displaying only the relevant information needed to complete a given task.
+---
 
+![p2-06](https://cloud.githubusercontent.com/assets/9341504/7052406/ff7f63ce-ddf3-11e4-9a8d-de51c67c7ad6.png)
+Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 
-#### 3. Offer Control  
-**Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.**  
+Example: Indicate what Watson is doing  
+_1. “Watson is analyzing 115 out of 150 data sets”_
+
+---
+
+![p2-07](https://cloud.githubusercontent.com/assets/9341504/7052407/ff8044f6-ddf3-11e4-81b3-b99599fd9418.png)
+Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
+
+Example: Provide evidence for insights  
+_1. “This answer was chosen because...”_
+
+---
+
+![p2-05](https://cloud.githubusercontent.com/assets/9341504/7052403/ff71ee6a-ddf3-11e4-9826-08eba56fab7d.png)
+Present insights early on, with an indication of accuracy or obscurity.
+
+Example: Show primary insights first, then load others  
+_1. Primary insights_  
+_2. “See other hypotheses”_
+
+---
+
+![p2-08](https://cloud.githubusercontent.com/assets/9341504/7052404/ff7e725c-ddf3-11e4-9ad6-4322800a00d9.png)
+Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming.
+
+Example: Progressive disclosure
+_1. “Show / Hide additional explanation”_
+_2. Additional explanation_
+
+---
+
+### 3. Offer Control  
+#### Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.
+
+---  
 
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 - Support users with copy and visual design that indicate collaboration or a conversation.
