@@ -25,7 +25,7 @@ Short description: Reduce complexity by informing the user's interactions with W
 
 
 #### 3. Offer Control  
-**Let the user choose choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.**  
+**Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.**  
 
 Short description: Let the user choose control when it is wanted.
 
