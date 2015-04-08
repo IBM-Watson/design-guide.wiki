@@ -3,12 +3,15 @@ Watson design principles are actionable guidelines that inform the design and de
 
 
 #### Introduce Cognitive  
-**Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed.**   
+##### Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed.   
 
 Callout: This relies on the principle of Introducing Cognitive.
 
-- Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations. 
+**Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.** 
 ![p1-01](https://cloud.githubusercontent.com/assets/9341504/7052399/ff704ac4-ddf3-11e4-816b-c9e1d5ac90c2.png)
+Example: Clarify with content
+1. “Remember that Chef Watson eats data, not real food. Use your own judgment when preparing these dishes.”
+
 - Educate the user throughout the experience without interrupting his or her workflow.
 - Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
 - Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
