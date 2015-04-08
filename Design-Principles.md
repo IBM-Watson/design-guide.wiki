@@ -20,16 +20,28 @@ _1. “Remember that Chef Watson eats data, not real food. Use your own judgment
 Educate the user throughout the experience without interrupting his or her workflow.  
 
 Example: Use empty states as unobtrusive reminders  
-1. “You still need to complete an action to see results.”
+_1. “You still need to complete an action to see results.”_
 
 ---
 
-- Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
-- Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
+![p1-03](https://cloud.githubusercontent.com/assets/9341504/7052402/ff71a252-ddf3-11e4-86b5-6df1377846a9.png)
+Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
 
+Example: Place helper text in a sidebar
+_1. “Did you know?...”_
 
-#### 2. Inform Interactions 
-**Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks.**  
+---
+
+![p1-04](https://cloud.githubusercontent.com/assets/9341504/7052400/ff70d930-ddf3-11e4-803a-ee8d6484b2df.png)
+Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
+
+Example: Set intelligent defaults
+_1. Based on the input data, this is a graph comparing REVENUE and TIME._
+_2. Choose a different variable to plot_
+
+---
+### Inform Interactions 
+#### Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
 
 - Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 - Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
