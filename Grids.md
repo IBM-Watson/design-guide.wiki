@@ -28,7 +28,7 @@ Ratios can be used to help set the tone for compositions. Choose one that makes 
 
 When designing for the ever evolving, unstable medium of the web, we must take care to ensure that the layouts work no matter the context. In order to do so, the grids need to be flexible and fluid, stretching and condensing to fill their space. At some points, though, the design or the content will no longer be displayed the way we would like. At this point we should change the grid to allow the content and design to be rearranged into a more optimal display.
 
-> Start with the small screen first, then expand until it looks like shit. TIME FOR A BREAKPOINT!
+> Start with the small screen first, then expand until it looks like sh*t. TIME FOR A BREAKPOINT!
 >
 > [Stephen Hay](https://twitter.com/brad_frost/status/233263892191662081)
 
