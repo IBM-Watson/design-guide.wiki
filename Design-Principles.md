@@ -42,7 +42,7 @@ _2. Choose a different variable to plot_
 ---
 
 ### Inform Interactions 
-#### Reduce the complexity of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
+#### Reduce the complexity of using Watson by informing the user's interactions as he or she collaborates with Watson to accomplish desired tasks. 
 
 ---
 
