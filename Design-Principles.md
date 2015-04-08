@@ -1,11 +1,10 @@
 # Design Principles
 Watson design principles are actionable guidelines that inform the design and development of cognitive software products, in order to provide consistently excellent experiences for users. They are meant to be applied in conjunction with the IBM Design Language best practices and principles. These design principles are explicitly related to Watson, but some principles may not apply to every use case.  
 
+---
 
 ### Introduce Cognitive  
 #### Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed.   
-
-Callout: This relies on the principle of Introducing Cognitive.
 
 **Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.** 
 ![p1-01](https://cloud.githubusercontent.com/assets/9341504/7052399/ff704ac4-ddf3-11e4-816b-c9e1d5ac90c2.png)
@@ -20,8 +19,6 @@ Example: Clarify with content
 #### 2. Inform Interactions 
 **Reduce the complexity and mystery of using Watson, by informing the user's interactions as they collaborate with Watson to accomplish desired tasks.**  
 
-Callout: This relies on the principle of Informing Interactions.
-
 - Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 - Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
 - Present insights early on, with an indication of accuracy or obscurity.
@@ -31,12 +28,17 @@ Callout: This relies on the principle of Informing Interactions.
 #### 3. Offer Control  
 **Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.**  
 
-Callout: This relies on the principle of Offering Control.
-
 - Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 - Support users with copy and visual design that indicate collaboration or a conversation.
 - Provide manual personalization options that are performed by the user, such as feedback mechanisms for users to "teach" Watson.
 - Provide automatic personalization options that are performed by Watson, such as gathering user information and preferences to apply to the experience.
+
+---
+
+#### Callouts
+Callout: This relies on the principle of Introducing Cognitive.
+Callout: This relies on the principle of Informing Interactions.
+Callout: This relies on the principle of Offering Control.
 
 ---
 
