@@ -8,7 +8,7 @@ Watson design principles are actionable guidelines that inform the design and de
 Short description: Provide "cognitive training wheels" and unobtrusive support.
 
 - Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.  
-- Educate the user throughout the experience without interrupting his or her workflow. For example, an "empty state" can unobtrusively remind a user that they still need to complete an action to see results.
+- Educate the user throughout the experience without interrupting his or her workflow.
 - Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
 - Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
 
