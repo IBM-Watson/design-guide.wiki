@@ -16,7 +16,8 @@ Watson design principles are actionable guidelines that inform the design and de
 Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
 
 _1. Based on the input data, this is a graph comparing REVENUE and TIME._  
-_2. Choose a different variable to plot_
+_2. Choose a different variable to plot_  
+
 ---
 
 ![p1-01](https://cloud.githubusercontent.com/assets/9341504/7052399/ff704ac4-ddf3-11e4-816b-c9e1d5ac90c2.png)
@@ -81,13 +82,16 @@ _2. Additional explanation_
 
 ### Offer Control  
 #### Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.
++ Show a clear best path, with alternatives
++ Indicate collaboration and conversation
++ Provide manual personalization options
++ Provide automatic personalization options
 
 ---  
 
 ![p3-09](https://cloud.githubusercontent.com/assets/9341504/7052408/ff80d2d6-ddf3-11e4-845b-be76b569bfb4.png)
 Denote a clear best path through the experience, while accommodating alternatives and seamless undos.
 
-Example: Show a clear best path, with alternatives  
 _1. Primary action_  
 _2. Secondary action_  
 _3. Alternative actions_
@@ -97,7 +101,6 @@ _3. Alternative actions_
 ![p3-10](https://cloud.githubusercontent.com/assets/9341504/7052405/ff7ed53a-ddf3-11e4-9545-1c028ccbf3c3.png)
 Support users with copy and visual design that indicate collaboration or a conversation.
 
-Example: Use copy and visual design to show collaboration  
 _1. “You want to accomplish ___________”_  
 _2. “Watson can do these actions to help you get there.”_  
 _3. Next steps for the user to choose from_
@@ -107,7 +110,6 @@ _3. Next steps for the user to choose from_
 ![p3-11](https://cloud.githubusercontent.com/assets/9341504/7052409/ff8da204-ddf3-11e4-9c7b-3d5ded89f3dd.png)
 Provide manual personalization options that are performed by the user, such as feedback mechanisms for users to "teach" Watson.
 
-Example: Provide feedback mechanisms  
 _1. “Teach Watson which filters are important to you”_
 
 ---
@@ -115,7 +117,6 @@ _1. “Teach Watson which filters are important to you”_
 ![p3-12](https://cloud.githubusercontent.com/assets/9341504/7052410/ff8e18ec-ddf3-11e4-8fb2-31edfe073ea0.png)
 Provide automatic personalization options that are performed by Watson, such as gathering user information and preferences to apply to the experience.
 
-Example: Automatic, personalized recommendations  
 _1. Recommendations based on saved queries_
 
 ---
