@@ -8,6 +8,14 @@ Watson design principles are actionable guidelines that inform the design and de
 
 ---
 
+![p1-04](https://cloud.githubusercontent.com/assets/9341504/7052400/ff70d930-ddf3-11e4-803a-ee8d6484b2df.png)
+Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
+
+Example: Set intelligent defaults  
+_1. Based on the input data, this is a graph comparing REVENUE and TIME._  
+_2. Choose a different variable to plot_
+---
+
 ![p1-01](https://cloud.githubusercontent.com/assets/9341504/7052399/ff704ac4-ddf3-11e4-816b-c9e1d5ac90c2.png)
 Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.
 
@@ -29,15 +37,6 @@ Integrate additional explanation into the visual hierarchy as a secondary focus 
 
 Example: Place helper text in a sidebar  
 _1. “Did you know?...”_
-
----
-
-![p1-04](https://cloud.githubusercontent.com/assets/9341504/7052400/ff70d930-ddf3-11e4-803a-ee8d6484b2df.png)
-Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
-
-Example: Set intelligent defaults  
-_1. Based on the input data, this is a graph comparing REVENUE and TIME._  
-_2. Choose a different variable to plot_
 
 ---
 
