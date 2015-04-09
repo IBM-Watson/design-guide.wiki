@@ -179,4 +179,77 @@ Delays need to be consistent - needs to have the same rate across.
 ## Animation Resources
 - - -
 
+## Implementation
+
+All of the animations live within an animation map. It looks a bit like this:
+
+```
+$animations: (
+  'fade-in': (
+    0%: (
+      opacity: 0
+    ),
+    100%: (
+      opacity: 1
+    )
+  ),
+  'slide-in--left' : (
+    0%: (
+      transform: translateY(-100%)
+    ),
+    100%: (
+      transform: translateY(0)
+    )
+  ),
+  'slide-in--right' : (
+    0%: (
+      transform: translateY(100%)
+    ),
+    100%: (
+      transform: translateY(0)
+    )
+  )
+);
+```
+
+The format of the map is (with everything between `<>` being variable:
+
+```
+$animations: (
+  '<animation name>': (
+    <keyframe%>: (
+      <property>: <value>;
+    ),
+    <keyframe%>: (
+      <property>: <value>;
+    )
+  )
+);
+
+In order to use any of these animations in your product, we've implemented an animate Sass mixin. All you could need to do is include the animation on the element. You do this with the following syntax: `@include animate(<animation name>, <duration>, <timing function>). If you do not specify the duration and timing function, we have included the default values of `2s` and `ease-in`.
+
+For example, you can implement `@include animate(fade-in);` or `@include animate(fade-in, 3s, $ibm-snapin);`.
+
+The current timing animations provided are:
+
+  - fade-in
+  - slide-in--left
+  - slide-in--right
+
+## Timing Functions
+
+The current timing functions provided are:
+
+  - ease-in
+  - ease-out
+  - bounce-out
+  - bounce-in
+  - bounce-in-out
+  - snap-in
+  - snap-out
+  - snap-in-out
+
+(explanation about timing functions?)
+
+
 [Debugging Chrome Animations](http://valhead.com/2015/01/06/quick-tip-chrome-animation-controls/)
