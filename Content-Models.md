@@ -156,7 +156,7 @@ Guidance around a specific subject
       * Type: link to source of quote
 
 **Color Swatch**
-  * Required
+  * Optional
   * Total: 1
   * Type: object
     * **Color block**
