@@ -166,17 +166,10 @@ A Sequence of actions animation is where you have multiple elements typically a 
 
 In the example above, the text animations and delay enhance by following the lead of the primary action (scaling of the box).
 
-#### Things to consider with Sequence of Actions:
-
- * Choreography: - Elements should have coordinate within hierarchy.
-
-### Delays
-
-Delays need to be consistent - needs to have the same rate across.
-
-** How to code delays.
 
 ## Animation Resources
+
+[Debugging Chrome Animations](http://valhead.com/2015/01/06/quick-tip-chrome-animation-controls/)
 
 
 ## Implementation
@@ -253,4 +246,3 @@ The current timing functions provided are:
 (explanation about timing functions?)
 
 
-[Debugging Chrome Animations](http://valhead.com/2015/01/06/quick-tip-chrome-animation-controls/)
