@@ -167,12 +167,7 @@ A Sequence of actions animation is where you have multiple elements typically a 
 In the example above, the text animations and delay enhance by following the lead of the primary action (scaling of the box).
 
 
-## Animation Resources
-
-[Debugging Chrome Animations](http://valhead.com/2015/01/06/quick-tip-chrome-animation-controls/)
-
-
-## Implementation
+## Implementation of Animation Library
 
 All of the animations live within an animation map. It looks a bit like this:
 
