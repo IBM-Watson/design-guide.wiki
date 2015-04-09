@@ -225,6 +225,7 @@ $animations: (
     )
   )
 );
+```
 
 In order to use any of these animations in your product, we've implemented an animate Sass mixin. All you could need to do is include the animation on the element. You do this with the following syntax: `@include animate(<animation name>, <duration>, <timing function>). If you do not specify the duration and timing function, we have included the default values of `2s` and `ease-in`.
 
