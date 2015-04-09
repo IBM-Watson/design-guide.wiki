@@ -15,15 +15,13 @@ Watson design principles are actionable guidelines that inform the design and de
 ![p1-04](https://cloud.githubusercontent.com/assets/9341504/7052400/ff70d930-ddf3-11e4-803a-ee8d6484b2df.png)
 Provide intelligent defaults and positive feedback to reinforce cognitive behaviors and gradually adjust the user’s habits.
 
-Example: Set intelligent defaults  
 _1. Based on the input data, this is a graph comparing REVENUE and TIME._  
 _2. Choose a different variable to plot_
 ---
 
 ![p1-01](https://cloud.githubusercontent.com/assets/9341504/7052399/ff704ac4-ddf3-11e4-816b-c9e1d5ac90c2.png)
 Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.
-
-Example: Clarify with copy  
+ 
 _1. “Remember that Chef Watson eats data, not real food. Use your own judgment when preparing these dishes.”_
 
 ---
@@ -31,7 +29,6 @@ _1. “Remember that Chef Watson eats data, not real food. Use your own judgment
 ![p1-02](https://cloud.githubusercontent.com/assets/9341504/7052401/ff70f474-ddf3-11e4-8620-4abe5346e3ca.png)
 Educate the user throughout the experience without interrupting their workflow.  
 
-Example: Empty states  
 _1. “You still need to complete an action to see results.”_
 
 ---
@@ -39,28 +36,29 @@ _1. “You still need to complete an action to see results.”_
 ![p1-03](https://cloud.githubusercontent.com/assets/9341504/7052402/ff71a252-ddf3-11e4-86b5-6df1377846a9.png)
 Integrate additional explanation into the visual hierarchy as a secondary focus so that it doesn’t get in the way of more experienced users.
 
-Example: Place helper text in a sidebar  
 _1. “Did you know?...”_
 
 ---
 
 ### Inform Interactions 
 #### Reduce the complexity of using Watson by informing the user's interactions as they collaborate with Watson to accomplish desired tasks. 
++ Demonstrate Watson's heavy lifting
++ Increase transparency when it helps the user
++ Present insights early on
++ Display Watson's insights as the user needs them
 
 ---
 
 ![p2-06](https://cloud.githubusercontent.com/assets/9341504/7052406/ff7f63ce-ddf3-11e4-9a8d-de51c67c7ad6.png)
 Demonstrate Watson’s heavy lifting with visual metaphors and indications of the actions Watson takes.
 
-Example: Indicate what Watson is doing  
 _1. “Watson is analyzing 115 out of 150 data sets”_
 
 ---
 
 ![p2-07](https://cloud.githubusercontent.com/assets/9341504/7052407/ff8044f6-ddf3-11e4-81b3-b99599fd9418.png)
 Increase transparency when it helps the user trust the accuracy of the insights Watson returns.
-
-Example: Provide evidence for insights  
+ 
 _1. “This answer was chosen because...”_
 
 ---
@@ -68,7 +66,6 @@ _1. “This answer was chosen because...”_
 ![p2-05](https://cloud.githubusercontent.com/assets/9341504/7052403/ff71ee6a-ddf3-11e4-9826-08eba56fab7d.png)
 Present insights early on, with an indication of accuracy or obscurity.
 
-Example: Show primary insights first, then load others  
 _1. Primary insights_  
 _2. “See other hypotheses”_
 
@@ -77,7 +74,6 @@ _2. “See other hypotheses”_
 ![p2-08](https://cloud.githubusercontent.com/assets/9341504/7052404/ff7e725c-ddf3-11e4-9ad6-4322800a00d9.png)
 Display Watson’s insights as the user needs them, so that interfaces aren’t cluttered or overwhelming.
 
-Example: Progressive disclosure  
 _1. “Show / Hide additional explanation”_  
 _2. Additional explanation_
 
