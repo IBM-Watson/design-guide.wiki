@@ -11,7 +11,7 @@ Watson design principles are actionable guidelines that inform the design and de
 ![p1-01](https://cloud.githubusercontent.com/assets/9341504/7052399/ff704ac4-ddf3-11e4-816b-c9e1d5ac90c2.png)
 Clarify Watson’s capabilities with hierarchy, copy, and interactions to help set appropriate user expectations.
 
-Example: Clarify with content  
+Example: Clarify with copy  
 _1. “Remember that Chef Watson eats data, not real food. Use your own judgment when preparing these dishes.”_
 
 ---
