@@ -177,7 +177,7 @@ Delays need to be consistent - needs to have the same rate across.
 ** How to code delays.
 
 ## Animation Resources
-- - -
+
 
 ## Implementation
 
