@@ -84,8 +84,7 @@ _2. Additional explanation_
 #### Let the user choose more help or less help by offering control when it is wanted. Watson experiences should naturally adapt to amplify the user's abilities and expertise.
 + Show a clear best path, with alternatives
 + Indicate collaboration and conversation
-+ Provide manual personalization options
-+ Provide automatic personalization options
++ Provide manual and automatic personalization options
 
 ---  
 
