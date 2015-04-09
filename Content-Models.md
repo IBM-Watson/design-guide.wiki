@@ -16,22 +16,107 @@ Ideals central to understanding Watson
   * Total: 1
   * Type: long text
 
-**Example**
+
+
+## Example
+A visual that further explains a point
+
+### Attributes
+
+**Example Image**
+  * Required
+  * Total: 1
+  * Type: absolute path to image/video
+	
+**Example Caption Title**
   * Optional
   * Total: 1
-  * Type: object
-    * **Example Image**
-      * Required
-      * Total: 1
-      * Type: absolute path to image/video
-    * **Example Caption Title**
-      * Optional
-      * Total: 1
-      * Type: short text
-    * **Example Caption**
-      * Required
-      * Total: 1
-      * Type: short text
+  * Type: short text
+
+**Example Caption Icon**
+  * Optional
+  * Total: 1
+  * Type: absolute path to image
+	
+**Example Caption**
+  * Required
+  * Total: 1
+  * Type: short text
+
+
+## Aside
+A short statement supporting the contet
+
+###Attributes
+
+**Description**
+  * Required
+  * Total: 1
+  * Type: short text
+
+
+## Inline Code Snippet
+Supporting code that can easily be copied
+
+###Attributes
+
+**Description**
+  * Required
+  * Total: 1
+  * Type: code
+  
+  
+## Block Quote
+Supporting quote that is displayed prominently on the page
+
+###Attributes
+
+**Quote**
+  * Required
+  * Total: 1
+  * Type: short text
+      
+**Name**
+  * Required
+  * Total: 1
+  * Type: short text
+      
+**Link**
+  * Optional
+  * Total: 1
+  * Type: link to source of quote
+
+##Color Swatch
+A block of color that also displays the relevant HEX, Sass, and RGB values
+
+###Attributes
+
+**Name**
+  * Required
+  * Total: 1
+  * Type: short text
+
+**Adjectives**
+  * Required
+  * Total: 2
+  * Type: short text
+
+**HEX Value**
+  * Required
+  * Total: 1
+  * Type: short text
+
+**Sass Variable**
+  * Required
+  * Total: 1
+  * Type: short text
+
+**RGB Value**
+  * Required
+  * Total: 1
+  * Type: short text
+
+      
 
 ## Principle
 
@@ -59,22 +144,6 @@ Actionable conventions for designing for Watson
   * Total: Minimum 1
   * Type: long text
 
-**Example**
-  * Optional
-  * Total: 1
-  * Type: object
-    * **Example Image**
-      * Required
-      * Total: 1
-      * Type: absolute path to image/video
-    * **Example Caption Title**
-      * Optional
-      * Total: 1
-      * Type: short text
-    * **Example Caption**
-      * Required
-      * Total: 1
-      * Type: short text
 
 ## Guideline
 
@@ -107,82 +176,6 @@ Guidance around a specific subject
   * Total: 1
   * Type: icon and one or more link to webpages or link to download a file
 
-**Aside**
-  * Optional
-  * Total: 1
-  * Type: short text
-
-**Inline Code Snippet**
-  * Optional
-  * Total: 1
-  * Type: code
-
-**Example**
-  * Optional
-  * Total: 1
-  * Type: object
-    * **Example Image**
-      * Required
-      * Total: 1
-      * Type: absolute path to image/video
-    * **Example Caption Title**
-      * Optional
-      * Total: 1
-      * Type: short text
-    * **Caption Icon**
-      * Optional
-      * Total: 1
-      * Type: absolute path to icon image
-    * **Example Caption**
-      * Required
-      * Total: 1
-      * Type: short text
-
-**Block Quote**
-  * Optional
-  * Total: 1
-  * Type: object
-    * **Quote**
-      * Required
-      * Total: 1
-      * Type: short text
-    * **Name**
-      * Required
-      * Total: 1
-      * Type: short text
-    * **Link**
-      * Optional
-      * Total: 1
-      * Type: link to source of quote
-
-**Color Swatch**
-  * Optional
-  * Total: 1
-  * Type: object
-    * **Color block**
-      * Required
-      * Total: 1
-      * Type: ??
-    * **Name**
-      * Required
-      * Total: 1
-      * Type: short text
-    * **Adjectives**
-      * Required
-      * Total: 2
-      * Type: short text
-    * **HEX Value**
-      * Required
-      * Total: 1
-      * Type: short text
-    * **Sass Variable**
-      * Required
-      * Total: 1
-      * Type: short text
-    * **RGB Value**
-      * Required
-      * Total: 1
-      * Type: short text
 
 ## Pattern
 
