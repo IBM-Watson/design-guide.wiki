@@ -4,7 +4,11 @@ Watson design principles are actionable guidelines that inform the design and de
 ---
 
 ### Introduce Cognitive
-#### Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed.   
+#### Give first-time users a set of "cognitive training wheels," then continue to provide unobtrusive support as needed.  
++ Provide intelligent defaults and positive feedback
++ Clarify Watson's capabilities
++ Educate the user throughout the experience
++ Integrate additional information as a secondary focus 
 
 ---
 
