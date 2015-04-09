@@ -167,7 +167,7 @@ A Sequence of actions animation is where you have multiple elements typically a 
 In the example above, the text animations and delay enhance by following the lead of the primary action (scaling of the box).
 
 
-## Implementation of Animation Library
+## Animation Library Implementation
 
 All of the animations live within an animation map. It looks a bit like this:
 
