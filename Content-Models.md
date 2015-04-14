@@ -1,4 +1,7 @@
-# Content Models
+## Primary Content Types
+
+These content types are the primary ones that get rendered into pages for the Design Library.
+
 
 ## Value
 
