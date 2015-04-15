@@ -30,7 +30,7 @@ Guidance around a specific subject
 
 ### Pattern
 
-A reusable, customizable interface pieces to be used in creating Watson experiences
+A reusable, customizable interface piece to be used in creating Watson experiences
 
 **_Attributes_**
 
