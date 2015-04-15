@@ -23,7 +23,7 @@ Guidance around a specific subject
   * Total: 1
   * Type: icon and one or more link to webpages or link to download a file
 
- **Variables**
+**Variables**
   * Optional
   * Total: Multiple
   * Type: Object
