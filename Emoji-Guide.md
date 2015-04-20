@@ -1,6 +1,6 @@
 ## For Commits
 
-:art: `:art:` when improving the format/structure of the code
+Consider starting the commit message with an applicable emoji:
 
 :memo: `:memo:` when writing docs
 
