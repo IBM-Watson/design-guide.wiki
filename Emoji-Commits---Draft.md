@@ -6,12 +6,6 @@
 
 :memo: `:memo:` when writing docs
 
-:penguin: `:penguin:` when fixing something on Linux
-
-:apple: `:apple:` when fixing something on Mac OS
-
-:checkered_flag: `:checkered_flag:` when fixing something on Windows
-
 :bug: `:bug:` when fixing a bug
 
 :fire: `:fire:` when removing code or files
