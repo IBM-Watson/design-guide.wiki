@@ -1,3 +1,5 @@
+## For Commits
+
 :art: `:art:` when improving the format/structure of the code
 
 :memo: `:memo:` when writing docs
@@ -21,3 +23,7 @@
 :arrow_down: `:arrow_down:` when downgrading dependencies
 
 :shirt: `:shirt:` when removing linter warnings
+
+## For Issues
+
+:+1: `:+1:` for approval
