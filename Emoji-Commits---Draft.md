@@ -1,10 +1,10 @@
 :art: `:art:` when improving the format/structure of the code
 
+:memo: `:memo:` when writing docs
+
 :racehorse: `:racehorse:` when improving performance
 
 :non-potable_water: `:non-potable_water:` when plugging memory leaks
-
-:memo: `:memo:` when writing docs
 
 :bug: `:bug:` when fixing a bug
 
