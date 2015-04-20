@@ -26,4 +26,5 @@ Consider starting the commit message with an applicable emoji:
 
 ## For Issues
 
-:+1: `:+1:` for approval
+:hand: `:hand:` for approve vote needed
+:+1: `:+1:` you approve of the action 
