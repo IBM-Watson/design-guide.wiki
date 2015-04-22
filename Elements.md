@@ -29,6 +29,18 @@ First level heading for associated section
 [Heading Level 2](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Second level heading within an associated section
 
+[Heading Level 3](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Third level heading within an associated section
+
+[Heading Level 4](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Fourth level heading within an associated section
+
+[Heading Level 5](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Fifth level heading within an associated section
+
+[Heading Level 6](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Sixth level heading within an associated section
+
 
 
 
