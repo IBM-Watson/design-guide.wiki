@@ -23,4 +23,12 @@ Computer code in text
 [Em](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Emphasized text
 
+[Heading Level 1](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+First level heading for associated section
+
+[Heading Level 2](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Second level heading within an associated section
+
+
+
 
