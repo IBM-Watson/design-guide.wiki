@@ -10,3 +10,9 @@ A blockquote, `<blockquote>`, indicates that the enclosed text is an extended qu
 
 [Body](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 The `<body>` tag defines the document's body, which contains all of its content.
+
+[Button](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Button, `<button>`, is an element which may serve as a trigger to an action. Submit buttons are linked to forms and push the data from the form to the server. Reset buttons will clear any inputs.
+
+[Checkbox](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+A single check box, `<input type=["checkbox"]>`, is an individual form option where multiple choices may be selected, including, but not requiring this particular element.
