@@ -76,3 +76,21 @@ Password input field for a form
 
 [Range Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Range input field for a form
+
+[Search Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Search input field for a form
+
+[Tel Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Tel input field for a form
+
+[Text Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Text input field for a form
+
+[Time Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Time input field for a form
+
+[URL Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+URL input field for a form
+
+[Week Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Week input field for a form
