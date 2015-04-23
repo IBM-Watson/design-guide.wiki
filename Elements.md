@@ -113,6 +113,15 @@ Preformatted text
 [Radio Button](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 A form field option where only one choice may be selected
 
+[Select](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+PLACEHOLDER
+
+[Strong](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Important (strong) text
+
+[Table](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Tabular information display
+
 [Textarea](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 A flexible and configurable area for a long-form text input
 
