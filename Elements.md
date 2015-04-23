@@ -106,3 +106,15 @@ Ordered list of items
 
 [Paragraph](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Defines paragraphs of text within a page
+
+[Pre](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Preformatted text
+
+[Radio Button](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+A form field option where only one choice may be selected
+
+[Textarea](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+A flexible and configurable area for a long-form text input
+
+[Unordered List](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Unordered list of items
