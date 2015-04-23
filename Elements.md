@@ -53,3 +53,15 @@ Datetime-local input field for a form
 [Datetime Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Datetime input field for a form
 
+[Email Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Email input field for a form
+
+[File Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+File input field for a form
+
+[Hidden Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Hidden input field for a form
+
+[Image Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Image input field for a form
+
