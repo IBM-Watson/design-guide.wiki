@@ -41,6 +41,15 @@ Fifth level heading within an associated section
 [Heading Level 6](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Sixth level heading within an associated section
 
+[Color Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Color input field for a form
 
+[Date Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)
+Date input field for a form
 
+[Datetime-local Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)
+Datetime-local input field for a form
+
+[Datetime Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)
+Datetime input field for a form
 
