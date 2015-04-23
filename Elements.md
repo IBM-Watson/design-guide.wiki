@@ -94,3 +94,15 @@ URL input field for a form
 
 [Week Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Week input field for a form
+
+[Input Field](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Input field for a form
+
+[Label](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+PLACEHOLDER
+
+[Ordered List](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Ordered list of items
+
+[Paragraph](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Defines paragraphs of text within a page
