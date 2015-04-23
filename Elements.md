@@ -65,3 +65,14 @@ Hidden input field for a form
 [Image Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Image input field for a form
 
+[Month Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Month input field for a form
+
+[Number Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Number input field for a form
+
+[Password Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Password input field for a form
+
+[Range Input](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+Range input field for a form
