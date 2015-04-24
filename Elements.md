@@ -41,58 +41,58 @@ Fifth level heading within an associated section
 [Heading Level 6](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Sixth level heading within an associated section
 
-[Input: Color](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Color](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Color input field for a form
 
-[Input: Date](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Date](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Date input field for a form
 
-[Input: Datetime-local](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Datetime-local](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Datetime-local input field for a form
 
-[Input: Datetime](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Datetime](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Datetime input field for a form
 
-[Input: Email](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Email](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Email input field for a form
 
-[Input: File](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - File](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 File input field for a form
 
-[Input: Hidden](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Hidden](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Hidden input field for a form
 
-[Input: Image](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Image](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Image input field for a form
 
-[Input: Month](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Month](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Month input field for a form
 
-[Input: Number](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Number](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Number input field for a form
 
-[Input: Password](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Password](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Password input field for a form
 
-[Input: Range](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Range](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Range input field for a form
 
-[Input: Search](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Search](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Search input field for a form
 
-[Input: Tel](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Tel](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Tel input field for a form
 
-[Input: Text](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Text](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Text input field for a form
 
-[Input: Time](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Time](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Time input field for a form
 
-[Input: URL](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - URL](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 URL input field for a form
 
-[Input: Week](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
+[Input - Week](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
 Week input field for a form
 
 [Input Field](http://pages.design.ibm.com/tremblay-us/ibm-watson-design-library/master/dist/index.html)  
