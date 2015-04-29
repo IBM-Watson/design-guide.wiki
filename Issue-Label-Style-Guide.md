@@ -102,3 +102,4 @@ No action needed or possible. The issue is either fixed, addressed better by oth
 * `invalid`
 * `duplicate`
 * `won't fix`
+* `on hold`
