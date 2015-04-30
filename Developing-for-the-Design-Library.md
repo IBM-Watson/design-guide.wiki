@@ -37,6 +37,7 @@ All work should be done on your own version of the Design Library and requests s
 1. [Fork and clone](https://guides.github.com/activities/forking/) this repository
 2. Open the repository's folder in your terminal
 3. Add this repository as a remote `git remote add upstream git@github.com:IBM-Watson/design-library.git`
+4. Run `git remote -v`. You should have 2 remotes, `origin` which is your fork, and `upstream` which is this repository
 
 ## Working with the Design Library
 
