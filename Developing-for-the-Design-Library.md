@@ -42,10 +42,10 @@ All work should be done on your own version of the Design Library and requests s
 
 Work is done on the Design Library through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. You should do this each time before you go to do work.
 
-1. `bower install`
-2. `vagrant up`
-3. `vagrant provision`
-4. `vagrant ssh -c 'gulp'`
+1. `bower install` - Install Bower dependencies
+2. `vagrant up` - Start the Vagrant Virtual Machine (if it's already up, that's OK)
+3. `vagrant provision` - Make sure the [runner](https://github.com/ibm-watson/runner) is up to date
+4. `vagrant ssh -c 'gulp'` - Run the `runner`
 
 **Note** The first time you run `vagrant up` it may take a while. It's downloading a the core files to run. Let it finish.
 
