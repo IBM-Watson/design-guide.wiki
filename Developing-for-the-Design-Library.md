@@ -53,7 +53,7 @@ Work is done on the Design Library through a Virtual Machine. To get the Virtual
 
 ## Creating a New Branch
 
-Whenever you want to create a new branch, the following steps should be taken:
+Whenever you want to create a new branch, run the following commands from your terminal inside your repository's folder:
 
 1. `git checkout develop` - Move in to your Develop folder
 2. `git fetch --all` - Get all updates from all remotes
