@@ -125,7 +125,9 @@ A visual that further explains a point.
 
 **_Usage_**
 
-If multiple are passed in, they are treated as a comparison and should be displayed in a gridded fashion. If a single item is passed in, it should be treated as a stand-alone display. If visual alternative is available, should be used, otherwise fall back to title.
+* `{{ _example.small(example) }}` - An individual small example. Expects a single example.
+* `{{ _example.large(example) }}` - An individual large example. Expects a single example.
+* `{{ _example.compare(examples) }}` - Multiple small examples being compared. Expects multiple samples.
 
 ### Aside
 
@@ -137,6 +139,10 @@ A content related to the surrounding content but can be considered separate from
   * Required
   * Total: 1
   * Type: short text
+
+**_Usage_**
+
+* `{{ _aside.aside(content) }}` - A single aside. Expects a single aside with a `description` attribute (not just the description). Markdown allowed.
   
 ### Block Quote
 
@@ -159,6 +165,10 @@ A section that is quoted from another source
   * Total: 1
   * Type: link to source of quote
 
+**_Usage_**
+
+* `{{ _quote.quote(blockquote) }}` - A single block quote.
+
 ### Color Swatch
 
 A specific color from the IBM Color Swatches and its meaning to Watson
@@ -179,6 +189,13 @@ A specific color from the IBM Color Swatches and its meaning to Watson
   * Optional
   * Total: Minimum of 1
   * Type: short text
+
+**_Usage_**
+
+* `{{ _color.swatch(color) }}` - A single color swatch, including its Sass, Hex and RGB values. Expects a single color
+* `{{ _color.swatchWithAttribute(color) }}` - A single color swatch, including its adjectives. Expects a single color
+* `{{ _color.adjectiveSwatches(colors) }}` - Multiple color swatches using the `swatchWithAttribute` template. Expects colors as an array in the `colors` attribute.
+* `{{ _color.groupSwatches(colors) }}` - Multiple color swatches using the `swatch` template. Expects `instructions` attribute explaining the group and an array of colors in the `colors` attribute.
 
 ### Detail
 
@@ -210,3 +227,7 @@ Deep dive into a specific
       - Required
       - Total: 1
       - Type: short text
+
+**_Usage_**
+
+* `{{ _detail.view(detail) }}` - Displays a single detail view.
