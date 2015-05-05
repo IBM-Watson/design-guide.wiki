@@ -46,3 +46,6 @@ Principles:
 
 Animation page: 
 * Don’t understand the animation or what it’s doing, so not sure how to connect it to a design
+
+
+**Designer #2**
