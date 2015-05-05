@@ -14,9 +14,9 @@
 
 ## Proposals for Release 1.0
 
-Integrate more orange in headings (h3) to break up blocks of text and guide the user through the content better
-Remove thick underline from the resources panel to differentiate from common tab patterns
-Add a larger line height to links in sub nav
+* Integrate more orange in headings (h3) to break up blocks of text and guide the user through the content better
+* Remove thick underline from the resources panel to differentiate from common tab patterns
+* Add a larger line height to links in sub nav
 
 
 ### Designer #1
