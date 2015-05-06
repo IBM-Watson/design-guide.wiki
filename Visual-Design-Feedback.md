@@ -28,6 +28,7 @@ _“It’s smaller so it feels like you don’t want me to read it"_
 ## Proposals for Release 1.1
 
 * Make visual examples larger and add more detail
+* Give more context to Accessible animation example
 * Visualize more content on Grids and Accessibility page (This will help to add more color to pages)
 * Break off "ecosystem partners" content into it's own page in branding (since it is a very text heavy page)
 
