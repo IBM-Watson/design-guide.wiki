@@ -1,6 +1,6 @@
 # 05/04/2015
 
-5: Feedback from 5 designers on visual design of the prototype (more coming soon!)
+**6**: Feedback from 6 designers on visual design of the prototype
 
 ## Insights:
 
