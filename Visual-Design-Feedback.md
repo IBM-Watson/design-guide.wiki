@@ -7,7 +7,6 @@
 * Too much grey overall
 * More space is needed for gutters (especially in places where there is text right next to a large image: ex. Principles)
 * Resources panel looks too similar to links/ tab pattern that IBM Design uses. It feels like there should be other tabs.
-* Make the numbered text in detail the same size as the description text
 * `figure` size text in Example content type should be the same/similar size as the text above it  
 _“It’s smaller so it feels like you don’t want me to read it"_
 * Sub nav needs more space between links. Bold (active state) makes the space feel tight
@@ -24,6 +23,7 @@ _“It’s smaller so it feels like you don’t want me to read it"_
 * Make looping gifs into a video so users can "pause"
 * Remove teal from Accessibility animation so it doesn't compete with interface colors
 * Add more space underneath statement of intent on Principles page, or add a sentence
+* make `figure` size text in Example content type the same/similar size as the text above it  
 
 ## Proposals for Release 1.1
 
