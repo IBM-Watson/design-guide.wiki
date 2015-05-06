@@ -5,18 +5,22 @@
 ## Insights:
 
 * Too much grey overall
+* More space is needed for gutters (especially in places where there is text right next to a large image: ex. Principles)
 * Resources panel looks too similar to links/ tab pattern that IBM Design uses. It feels like there should be other tabs.
 * `figure` size text in Example content type should be the same/similar size as the text above it  
 _“It’s smaller so it feels like you don’t want me to read it"_
 * Sub nav needs more space between links. Bold (active state) makes the space feel tight
 * More visual examples to support content (specifically Grids, Logo vs Avatar, and Accessibility Animation)
-* Animation example is too vague and hard to understand where to use it
+* Larger and more detailed visual examples that relate to one another (Accessibility/ Animation)
+* Looping animations should have a "pause" option, like guidelines specify.
 
 ## Proposals for Release 1.0
 
 * Integrate more orange in headings (h3) to break up blocks of text and guide the user through the content better
 * Remove thick underline from the resources panel to differentiate from common tab patterns
 * Add a larger line height to links in sub nav
+* Increase gutter space between columns
+* Make looping gifs into a video so users can "pause"
 
 
 ## Feedback from testing:
