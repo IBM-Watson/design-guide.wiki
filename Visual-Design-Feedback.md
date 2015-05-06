@@ -7,7 +7,7 @@
 * Too much grey overall
 * Resources panel looks too similar to links/ tab pattern that IBM Design uses. It feels like there should be other tabs.
 * `figure` size text in Example content type should be the same/similar size as the text above it  
-**“It’s smaller so it feels like you don’t want me to read it"**
+_“It’s smaller so it feels like you don’t want me to read it"_
 * Sub nav needs more space between links. Bold (active state) makes the space feel tight
 * More visual examples to support content (specifically Grids, Logo vs Avatar, and Accessibility Animation)
 * Animation example is too vague and hard to understand where to use it
@@ -35,7 +35,7 @@ Resources Panel:
 
 Accessibility page:
 * Smaller text under the description doesn’t make sense because it feels less important visually, but the content is just as important. 
-* “It’s there, but it doesn’t want me to read it"
+* _“It’s there, but it doesn’t want me to read it"_
 * The numbers shouldn’t be teal since they are not apart of the example image
 
 Footer:
@@ -45,14 +45,14 @@ Principles:
 * Numbered text is confusing and doesn’t connect well to the text above it
 
 Animation page: 
-* Don’t understand the animation or what it’s doing, so not sure how to connect it to a design
+* _"Don’t understand the animation or what it’s doing, so not sure how to connect it to a design"_
 
 
 ### Designer #2
 
 Overall:
 * The structure is good; easily digestible 
-* "I want to see more visual examples of actual interfaces". Ex: “Inspiration” section of IBM Design
+* _"I want to see more visual examples of actual interfaces"_. Ex: “Inspiration” section of IBM Design
 * Would like to see an example that she can hover over and identify multiple elements (H tags, link, etc.)
 
 Home page:
@@ -62,11 +62,11 @@ Sub nav:
 * Bold links in the sub nav feels too tight
 
 Design Principles:
-* "Not sure what you want me to do with the principles"
+* _"Not sure what you want me to do with the principles"_
 
 Bottom Nav Buttons:
 * They are too big
-* “I want to click through to the next section” (End of Guidelines> UI Patterns)
+* _“I want to click through to the next section” _(End of Guidelines> UI Patterns)
 
 Wordmark and Logo:
 * Show a visual example of an appropriate usage of logo
@@ -79,7 +79,7 @@ Overall:
 
 Resources Panel:
 * Styling is too close to tabs/ active links
-* “This feels strange, like there should be other tabs here."
+* _“This feels strange, like there should be other tabs here."_
 
 Grids Page:
 * Too much text. Would like to see more visual examples. 
@@ -127,12 +127,12 @@ Bottom nav buttons (new):
 Principles:
 * not much space around the images. They need more breathing room
 * hard to connect numbers to images
-* “My eyes go straight down the images, and not to the text"
+* _“My eyes go straight down the images, and not to the text"_
 
 ### Designer #5
 
 Overall:
-* "Orange and teal color palette seems more serious than the airy/ cutesy blue and green palette"
+* _"Orange and teal color palette seems more serious than the airy/ cutesy blue and green palette"_
 * Primarily scrolling back to the top to go to different sub-sections
 
 Principles:
@@ -152,3 +152,39 @@ Back to Top:
 
 Components:
 * As a designer not familiar with coding, seeing a rendered example of an element is helpful
+
+### Designer #6
+
+
+Overall:
+* Links are easy to distinguish, which is something that has been hard to find on Watson site’s using the old blue
+* There is a good flow and implied reading order, but breaking up the pages so much makes some content feel siloed
+* World like to see more visual examples that build on/ relate to one another
+* Everything is clear and informative individually, but missing a place that ties everything together
+* _“All of the details feel right, but I am missing the holistic view"_
+
+Suggestions:
+* Start with the same grey interface (like in Principles) and build on that throughout the site by adding each element. 
+* Relates it to a Construction document: “Here is what the building looks like (holistic view), and here are the walls, floors, etc of the building (drilling into the details)"
+
+Color:
+* Color is fine. Not distracting
+
+Typography page:
+* Makes sense that there is a lot of text here, but it feels like too much
+
+Principles:
+* Text is easy to digest. Points and clear. Appreciates that there very specific examples.
+* Space underneath sub nav is awkward
+* “Offer control” example #3 is on top of light grey box, while everything else with numbers is dark grey
+
+Accessibility:
+* _"Shouldn’t there be a way to pause this animation?"_
+
+Guidelines:
+* content on Accessibility page doesn’t feel as digestible as content in Principles (very small chunks of information)
+
+Grids:
+* _"Shouldn’t there be a way to pause this animation?"_
+* Too much text at the beginning to the page. I want to see visuals before I scroll. 
+* “I have to scroll to see the interesting stuff!"
