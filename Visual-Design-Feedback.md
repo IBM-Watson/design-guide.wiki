@@ -21,7 +21,7 @@
 
 ## Feedback from testing:
 
-**Designer #1**
+### Designer #1
 
 Overall:
 * Heavy use of grey weighs down the design and makes it feel muddy/ dull. More contrast is needed.
@@ -48,7 +48,7 @@ Animation page:
 * Don’t understand the animation or what it’s doing, so not sure how to connect it to a design
 
 
-**Designer #2**
+### Designer #2
 
 Overall:
 * The structure is good; easily digestible 
@@ -71,7 +71,7 @@ Bottom Nav Buttons:
 Wordmark and Logo:
 * Show a visual example of an appropriate usage of logo
 
-**Designer #3**
+### Designer #3
 
 Overall:
 * Columns need more breathing room
@@ -101,7 +101,7 @@ Typography
 Wordmark
 * Align the examples to the title, not the icon so it feels more refined
 
-**Designer #4**
+### Designer #4
 
 Overall:
 * Color is used sparingly so it’s seems like it is being used purposefully, instead of decoratively
@@ -129,7 +129,7 @@ Principles:
 * hard to connect numbers to images
 * “My eyes go straight down the images, and not to the text"
 
-**Designer #5**
+### Designer #5
 
 Overall:
 * "Orange and teal color palette seems more serious than the airy/ cutesy blue and green palette"
