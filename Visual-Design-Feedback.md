@@ -21,6 +21,15 @@ _“It’s smaller so it feels like you don’t want me to read it"_
 * Add a larger line height to links in sub nav
 * Increase gutter space between columns
 * Make looping gifs into a video so users can "pause"
+* Remove teal from Accessibility animation so it doesn't compete with interface colors
+* Add more space underneath statement of intent on Principles page, or add a sentence
+
+## Proposals for Release 1.1
+
+* Make visual examples larger and add more detail
+* Visualize more content on Grids and Accessibility page (This will help to add more color to pages)
+* Break off "ecosystem partners" content into it's own page in branding (since it is a very text heavy page)
+
 
 
 ## Feedback from testing:
