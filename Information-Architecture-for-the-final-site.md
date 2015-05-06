@@ -1,3 +1,50 @@
+# Final IA
+Final IA:
+
+/Home
+
+/Principles --> goes to /Principles/IntroduceCognitive
+/Principles/IntroduceCognitive
+/Principles/InformInteractions
+/Principles/OfferControl
+
+/Guidelines --> goes to /Guidelines/Style/Accessibility
+
+/Guidelines/Style/ --> goes to /Guidelines/Style/Accessibility
+/Guidelines/Style/Accessibility
+/Guidelines/Style/Color
+/Guidelines/Style/Grids
+/Guidelines/Style/Typography
+
+/Guidelines/Interaction --> goes to /Guidelines/Interaction/Animation
+/Guidelines/Interaction/Animation
+/Guidelines/Interaction/SignaturePatterns
+/Guidelines/Interaction/SignaturePatterns/Avatar
+
+/Guidelines/Branding --> goes to /Guidelines/Branding/Wordmark
+/Guidelines/Branding/Wordmark
+
+/UIPatterns --> Goes to /UIPatterns/Documentation/GettingStarted
+
+/UIPatterns/Documentation --> goes to /UIPatterns/Documentation/GettingStarted
+/UIPatterns/Documentation/GettingStarted
+/UIPatterns/Documentation/Settings
+/UIPatterns/Documentation/Animation
+/UIPatterns/Documentation/JavascriptStandards
+
+/UIPatterns/Patterns --> goes to /UIPatterns/Patterns/Elements
+/UIPatterns/Patterns/Elements
+
+/UIPatterns/Patterns/Elements/anchorlink
+/UIPatterns/Patterns/Elements/blockquote
+/UIPatterns/Patterns/Elements/body
+/UIPatterns/Patterns/Elements/button
+[...]
+/UIPatterns/Patterns/Components
+/UIPatterns/Patterns/Layouts
+
+---
+
 # Cardsorting
 I spent two days conducting card sorting exercises with 11 different visual designers, developers, and user experience designers. They sorted cards that included all of the Library's parts including: guidelines, principles, style guide parts, and HTML elements. For the first part of the sorting, I asked them to create the most intuitive groupings of parts, and then create their own names for each category. For the second part of the exercise, I asked them to look at the categories that we're considering and see how they would reorganize their groupings and apply the categories.
 
