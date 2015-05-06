@@ -16,7 +16,6 @@ _“It’s smaller so it feels like you don’t want me to read it"_
 
 ## Proposals for Release 1.0
 
-* Integrate more orange in headings (h3) to break up blocks of text and guide the user through the content better
 * Remove thick underline from the resources panel to differentiate from common tab patterns
 * Add a larger line height to links in sub nav
 * Increase gutter space between columns
