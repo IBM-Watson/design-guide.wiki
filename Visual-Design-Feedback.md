@@ -4,7 +4,7 @@
 
 ## Insights:
 
-* Too much grey overall
+* Too much grey overall. Incorporate more color to break up text blocks.
 * More space is needed for gutters (especially in places where there is text right next to a large image: ex. Principles)
 * Resources panel looks too similar to links/ tab pattern that IBM Design uses. It feels like there should be other tabs.
 * `figure` size text in Example content type should be the same/similar size as the text above it  
