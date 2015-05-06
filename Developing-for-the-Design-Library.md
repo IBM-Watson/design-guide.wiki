@@ -1,4 +1,4 @@
-Please read our [Contributing Guidelines](https://github.com/IBM-Watson/design-library/blob/develop/CONTRIBUTING.md) for a full understanding of the process of contributing to the Watson Design Library.
+Please read our [Contributing Guidelines](https://github.com/IBM-Watson/design-library/blob/develop/CONTRIBUTING.md) for a full understanding of the process of contributing to the Watson Design Library. Links will often have full installation instructions, please be sure to click in to them and follow the instructions posted within
 
 ## Pre Setup
 
