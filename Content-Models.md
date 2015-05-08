@@ -62,6 +62,19 @@ A reusable, customizable interface piece to be used in creating Watson experienc
       * Total: 1
       * type: short text
 
+**Settings**
+  * Optional
+  * Total: Multiple
+  * Type: object
+    * **Setting String**
+      * Required
+      * Total: 1
+      * Type: short text
+    * **Description**
+      * Required
+      * Total: 1
+      * type: short text
+
 **Source Code**
   * Required
   * Total: 1
