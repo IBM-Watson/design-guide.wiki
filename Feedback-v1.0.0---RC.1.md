@@ -1,6 +1,6 @@
 This wiki page holds feedback from users for v1.0.0 - RC.1
 
-## User #1
+## User #1 Design / Developer
 
 **Site feedback:**
 
