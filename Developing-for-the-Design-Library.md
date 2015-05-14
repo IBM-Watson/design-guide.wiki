@@ -43,7 +43,7 @@ All work should be done on your own version of the Design Library and requests s
 3. Add this repository as a remote `git remote add upstream https://github.com/IBM-Watson/design-library.git`
 4. Run `git remote -v`. You should have 2 remotes, `origin` which is your fork, and `upstream` which is this repository
 
-## Working with the Design Library
+## Working with the Design Guide
 
 Work is done on the Design Library through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. **You should do this each time before you go to do work**.
 
@@ -66,3 +66,5 @@ Whenever you want to create a new branch, run the following commands from your t
 4. `git push origin develop` - Put the changes on to your fork's `develop` branch
 5. `git checkout -b {{branch}}` Create a new branch where `{{branch}}` is replaced with a branch name following our [Branching Model](https://github.com/IBM-Watson/design-library/blob/develop/CONTRIBUTING.md#branching-model)
 6. `git push -u origin {{branch}}` Put the new branch on to your fork where `{{branch}} is replaced with the same branch name as before
+
+Once finished, run through the [Working with the Design Guide](https://github.com/IBM-Watson/design-library/wiki/Developing-for-the-Design-Library#working-with-the-design-guide) commands
