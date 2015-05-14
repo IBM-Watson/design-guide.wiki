@@ -1,4 +1,4 @@
-Please read our [Contributing Guidelines](https://github.com/IBM-Watson/design-library/blob/develop/CONTRIBUTING.md) for a full understanding of the process of contributing to the Watson Design Library. Links will often have full installation instructions, please be sure to click in to them and follow the instructions posted within
+Please read our [Contributing Guidelines](https://github.com/IBM-Watson/design-library/blob/develop/CONTRIBUTING.md) for a full understanding of the process of contributing to the Watson Design Guide. Links will often have full installation instructions, please be sure to click in to them and follow the instructions posted within
 
 ## Pre Setup
 
@@ -36,7 +36,7 @@ If you are on a **Linux Computer**
 
 ## Setup
 
-All work should be done on your own version of the Design Library and requests should be made back in to contribute.
+All work should be done on your own version of the Design Guide and requests should be made back in to contribute.
 
 1. [Fork and clone](https://guides.github.com/activities/forking/) this repository
 2. Open the repository's folder in your terminal
@@ -45,7 +45,7 @@ All work should be done on your own version of the Design Library and requests s
 
 ## Working with the Design Guide
 
-Work is done on the Design Library through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. **You should do this each time before you go to do work**.
+Work is done on the Design Guide through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. **You should do this each time before you go to do work**.
 
 1. `bower install` - Install Bower dependencies
 2. `vagrant up` - Start the Vagrant Virtual Machine (if it's already up, that's OK)
