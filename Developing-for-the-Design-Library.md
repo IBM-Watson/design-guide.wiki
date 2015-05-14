@@ -45,7 +45,7 @@ All work should be done on your own version of the Design Library and requests s
 
 ## Working with the Design Library
 
-Work is done on the Design Library through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. You should do this each time before you go to do work.
+Work is done on the Design Library through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. **You should do this each time before you go to do work**.
 
 1. `bower install` - Install Bower dependencies
 2. `vagrant up` - Start the Vagrant Virtual Machine (if it's already up, that's OK)
