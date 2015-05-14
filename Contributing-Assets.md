@@ -1,4 +1,4 @@
-#Contributing Assets to the Watson Design Guide
+#Contributing Assets to the WDG
 
 ##Optimize SVGs
 
