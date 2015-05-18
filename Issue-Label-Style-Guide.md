@@ -2,14 +2,15 @@ Our issue label style guide is based on [Robin's Style Guide for Tagging](https:
 
 ## Platform
 
-Our repository covers three areas: the patterns, the language, and the library. Issues will be related to one of those three areas. If an issue is related to the task runner, it should get labeled as such
+Our repository covers three areas: the patterns, the language, and the guide (`library` folder). Issues will be related to one of those three areas. If an issue is related to the task runner, it should get labeled as such, same with the wiki.
 
 **Color:** #C0E6FF
 
 * `design language`
-* `design library`
+* `design guide`
 * `design patterns`
 * `runner`
+* `wiki`
 
 ## Problems
 
@@ -20,6 +21,7 @@ Issues that make the product feel broken or prevent us from doing further work. 
 * `bug`
 * `hotfix`
 * `blocked`
+* `blocker`
 * `externally blocked`
 
 ## Mindless
@@ -80,7 +82,7 @@ Brand new functionality or guidelines. Each label corresponds to a branch prefix
 * `core`
 * `feature`
 * `language`
-* `library`
+* `guide`
 * `pattern`
 * `release`
 
