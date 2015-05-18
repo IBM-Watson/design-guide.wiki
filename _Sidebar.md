@@ -1,7 +1,7 @@
 ##Using the Watson Design Guide
 [Home]  
-[Content Models]
-[Contributing Assets]
+[Content Models]  
+[Contributing Assets]  
 [Developing for the Design Guide]  
 [URL Structure]  
 
@@ -9,7 +9,7 @@
 [Visual Design Feedback]  
 
 ##Future Work & Content
-[Brand Attributes]
+[Brand Attributes]  
 [Layouts]  
 
 [Home]: /IBM-Watson/design-library/wiki
