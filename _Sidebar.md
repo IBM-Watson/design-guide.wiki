@@ -1,7 +1,7 @@
 ##Using the Watson Design Guide
 [Home](/IBM-Watson/design-library/wiki)  
-[Content Models](/IBM-Watson/design-library/wiki/Content-Models)
-[Contributing Assets](/IBM-Watson/design-library/wiki/Contributing-Assets)
+[Content Models](/IBM-Watson/design-library/wiki/Content-Models)  
+[Contributing Assets](/IBM-Watson/design-library/wiki/Contributing-Assets)  
 [Developing for the Design Guide]  
 [URL Structure]  
 
