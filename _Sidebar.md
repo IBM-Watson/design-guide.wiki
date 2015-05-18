@@ -4,11 +4,11 @@
 [URL Structure]  
 
 
-###User Research
+##User Research
 [Visual Design Feedback]  
 
 
-####Future Work & Content
+##Future Work & Content
 [Layouts]  
 
 [Home]: /wiki
