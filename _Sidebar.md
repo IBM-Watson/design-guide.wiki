@@ -10,7 +10,7 @@
 ##User Research & Testing
 [Design Principles](IBM-Watson/design-library/wiki/Design-Principles-Research)  
 [Feedback for v1.0.0 RC1](/IBM-Watson/design-library/wiki/Feedback-v1.0.0---RC.1)  
-[Information Architecture](/IBM-Watson/design-library/wiki/Information-Architecture-for-the-final-site)  
+[IA & Site Mapping](/IBM-Watson/design-library/wiki/Information-Architecture-for-the-final-site)  
 [Visual Design Feedback](/IBM-Watson/design-library/wiki/Visual-Design-Feedback)  
 [Visual Designer Interviews](/IBM-Watson/design-library/wiki/Interviews---Watson-Visual-Designers)  
 
