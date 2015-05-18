@@ -9,8 +9,8 @@
 ##Future Work & Content
 [Layouts]  
 
-[Home]: /wiki
-[Developing for the Design Guide]: /wiki/Developing-for-the-Design-Guide
-[URL Structure]: /wiki/URL-Structure
-[Visual Design Feedback]: /wiki/Visual-Design-Feedback
-[Layouts]: /wiki/Layouts
+[Home]: /IBM-Watson/design-library/wiki
+[Developing for the Design Guide]: /IBM-Watson/design-library/wiki/Developing-for-the-Design-Guide
+[URL Structure]: /IBM-Watson/design-library/wiki/URL-Structure
+[Visual Design Feedback]: /IBM-Watson/design-library/wiki/Visual-Design-Feedback
+[Layouts]: /IBM-Watson/design-library/wiki/Layouts
