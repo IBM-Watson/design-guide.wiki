@@ -2,5 +2,5 @@
 
 This wiki provides the following information:
 + Specific guidelines for using the WDG
-+ Documentation of user testing & research
++ Documentation of user research & testing
 + Content for future releases
