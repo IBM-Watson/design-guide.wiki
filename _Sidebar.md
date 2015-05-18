@@ -1,14 +1,14 @@
-###Using the Watson Design Guide
+####Using the Watson Design Guide
 [Home]  
 [Developing for the Design Guide]  
 [URL Structure]  
 
 
-###User Research
+####User Research
 [Visual Design Feedback]  
 
 
-###Future Work & Content
+####Future Work & Content
 [Layouts]  
 
 [Home]: /wiki
