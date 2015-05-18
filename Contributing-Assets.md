@@ -8,4 +8,4 @@ For compressing videos, we use the [Miro Converter](http://www.mirovideoconverte
 
 ##Get Rid of That Annoying Green Line
 
-With using the [H.264 / MP4](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC) compression, one needs to make sure your video dimensions are divisible by 4 in order for the video to render correctly with no black or green line artifacts.
+With using the [H.264 / MP4](http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC) compression, make sure your video dimensions are divisible by 4 in order for the video to render correctly with no black or green line artifacts.
