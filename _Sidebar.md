@@ -4,12 +4,15 @@
 [Content Models](/IBM-Watson/design-library/wiki/Content-Models)  
 [Contributing Assets](/IBM-Watson/design-library/wiki/Contributing-Assets)  
 [Developing for the Design Guide](/IBM-Watson/design-library/wiki/Developing-for-the-Design-Guide)  
+[Issue Labels](/IBM-Watson/design-library/wiki/Issue-Label-Style-Guide)
 [URL Structure](/IBM-Watson/design-library/wiki/URL-Structure)
 
 ##User Research & Testing
 [Design Principles](IBM-Watson/design-library/wiki/Design-Principles-Research)  
 [Feedback for v1.0.0 RC1](/IBM-Watson/design-library/wiki/Feedback-v1.0.0---RC.1)  
+[Information Architecture](/IBM-Watson/design-library/wiki/Information-Architecture-for-the-final-site)  
 [Visual Design Feedback](/IBM-Watson/design-library/wiki/Visual-Design-Feedback)  
+[Visual Designer Interviews](/IBM-Watson/design-library/wiki/Interviews---Watson-Visual-Designers)  
 
 ##Future Work & Content
 [Brand Attributes](/IBM-Watson/design-library/wiki/Brand-Attributes)  
