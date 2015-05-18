@@ -6,7 +6,9 @@
 [Developing for the Design Guide](/IBM-Watson/design-library/wiki/Developing-for-the-Design-Guide)  
 [URL Structure](/IBM-Watson/design-library/wiki/URL-Structure)
 
-##User Research
+##User Research & Testing
+[Design Principles](IBM-Watson/design-library/wiki/Design-Principles-Research)  
+[Feedback for v1.0.0 RC1](/IBM-Watson/design-library/wiki/Feedback-v1.0.0---RC.1)  
 [Visual Design Feedback](/IBM-Watson/design-library/wiki/Visual-Design-Feedback)  
 
 ##Future Work & Content
