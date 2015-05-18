@@ -4,7 +4,7 @@
 [Content Models](/IBM-Watson/design-library/wiki/Content-Models)  
 [Contributing Assets](/IBM-Watson/design-library/wiki/Contributing-Assets)  
 [Developing for the Design Guide](/IBM-Watson/design-library/wiki/Developing-for-the-Design-Guide)  
-[Issue Labels](/IBM-Watson/design-library/wiki/Issue-Label-Style-Guide)  
+[Issue Label Style Guide](/IBM-Watson/design-library/wiki/Issue-Label-Style-Guide)  
 [URL Structure](/IBM-Watson/design-library/wiki/URL-Structure)  
 
 ##User Research & Testing
