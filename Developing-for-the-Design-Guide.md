@@ -52,6 +52,10 @@ To update your environment, run the following commands from your terminal inside
 1. `npm update` - Update Node dependencies
 2. `npm run install:bower` - Install/Update Bower dependencies
 
+To run the development environment, run the following command from your terminal inside your repository's folder. Let it run in the background:
+
+`gulp` - Run the development environment
+
 ## Creating a New Branch
 
 Whenever you want to create a new branch, run the following commands from your terminal inside your repository's folder:
