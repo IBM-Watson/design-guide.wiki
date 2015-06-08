@@ -4,9 +4,7 @@ Please read our [Contributing Guidelines](https://github.com/IBM-Watson/design-l
 
 Before we get started, the following items need to be installed on our computers:
 
-1. [Vagrant](https://www.vagrantup.com/downloads.html) - Check to see if it's installed by running `vagrant -h` in your terminal
-2. [VirtualBox](https://www.virtualbox.org/wiki/Downloads) - Check to see if it's installed by running `virtualbox -h` in your terminal
-3. [Git](http://git-scm.com/downloads) - Check to see if it's installed by running `git --help` in your terminal
+[Git](http://git-scm.com/downloads) - Check to see if it's installed by running `git --help` in your terminal
 
 If you are on an **Apple Computer**:
 
@@ -45,16 +43,14 @@ All work should be done on your own version of the Design Guide and requests sho
 
 ## Working with the Design Guide
 
-Work is done on the Design Guide through a Virtual Machine. To get the Virtual Machine running, run the following commands from your terminal inside your repository's folder. **You should do this each time before you go to do work**.
+Work is done on the Design Guide locally using a Node development environment. To get the environment working, run the following command from your terminal inside your repository's folder:
 
-1. `bower install` - Install Bower dependencies
-2. `vagrant up` - Start the Vagrant Virtual Machine (if it's already up, that's OK)
-3. `vagrant provision` - Make sure the [runner](https://github.com/ibm-watson/runner) is up to date
-4. `vagrant ssh -c 'gulp'` - Run the `runner`
+`npm install` - Install Node and Bower dependencies
 
-**Note** The first time you run `vagrant up` it may take a while. It's downloading a the core files to run. Let it finish.
+To update your environment, run the following commands from your terminal inside your repository's folder. This should be run whenever a new branch is created or you know dependencies have been updated:
 
-**Note** If you are asked to type in your password, you will not see any indication that your password is being typed. That's OK and a security feature of the command line.
+1. `npm update` - Update Node dependencies
+2. `npm run install:bower` - Install/Update Bower dependencies
 
 ## Creating a New Branch
 
@@ -67,4 +63,4 @@ Whenever you want to create a new branch, run the following commands from your t
 5. `git checkout -b {{branch}}` Create a new branch where `{{branch}}` is replaced with a branch name following our [Branching Model](https://github.com/IBM-Watson/design-library/blob/develop/CONTRIBUTING.md#branching-model)
 6. `git push -u origin {{branch}}` Put the new branch on to your fork where `{{branch}} is replaced with the same branch name as before
 
-Once finished, run through the [Working with the Design Guide](https://github.com/IBM-Watson/design-library/wiki/Developing-for-the-Design-Library#working-with-the-design-guide) commands
+Once finished, run through the [Working with the Design Guide](https://github.com/IBM-Watson/design-library/wiki/Developing-for-the-Design-Guide#working-with-the-design-guide) commands
