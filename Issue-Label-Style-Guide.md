@@ -1,4 +1,4 @@
-![Issue Label Style Guide](http://snugug.github.io/people-first/images/tags.gif)
+[![Issue Label Style Guide](http://snugug.github.io/people-first/images/tags.gif)](http://snugug.github.io/people-first/images/tags.gif)
 
 
 ## Platform
