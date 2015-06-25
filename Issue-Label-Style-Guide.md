@@ -5,8 +5,8 @@
 
 Our repository covers three areas: the patterns, the language, and the guide (`library` folder). Issues will be related to one of those three areas. If an issue is related to the task runner, it should get labeled as such, same with the wiki.
 
-* `design language`
-* `design guide`
+* `design site`
+* `design guides`
 * `design patterns`
 * `runner`
 * `wiki`
