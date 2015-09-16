@@ -8,7 +8,7 @@
 [URL Structure](/IBM-Watson/design-library/wiki/URL-Structure)  
 
 ##User Research & Testing
-[Design Principles](IBM-Watson/design-library/wiki/Design-Principles-Research)  
+[Design Principles](/IBM-Watson/design-guide/wiki/Design-Principles-Research)  
 [Feedback for v1.0.0 RC1](/IBM-Watson/design-library/wiki/Feedback-v1.0.0---RC.1)  
 [Future User Tests](https://github.com/IBM-Watson/design-library/wiki/Future-User-Tests)  
 [IA & Site Mapping](/IBM-Watson/design-library/wiki/Information-Architecture-for-the-final-site)  
