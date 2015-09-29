@@ -18,9 +18,9 @@ If you are on an **Apple Computer**:
 
 If you are on a **Windows Computer**
 
-1. [NVM for Windows](https://github.com/hakobera/nvmw)
+1. [NVM for Windows](https://github.com/coreybutler/nvm-windows)
 2. [Node.js](https://nodejs.org/) - Install by running `nvm install v0.12` in your terminal.
-3. Add `nvm use v0.12` to the same file you edited in Step 2. Save, close, and re-open your terminal
+3. Run `nvm use v0.12` to start Node when you want to use it
 4. [Bower](http://bower.io/) - Check to see if it's installed by running `bower -h`
 
 If you are on a **Linux Computer**
